@@ -1,0 +1,16 @@
+[Unit]
+Description=Homelab encrypted backup and recovery agent
+After=network-online.target
+Wants=network-online.target
+[Service]
+ExecStart=/usr/bin/python3 /opt/homelab-backup-agent/agent.py
+WorkingDirectory=/opt/homelab-backup-agent
+Environment=PYTHONDONTWRITEBYTECODE=1
+Restart=always
+RestartSec=5
+UMask=0077
+KillMode=control-group
+TimeoutStopSec=90
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target

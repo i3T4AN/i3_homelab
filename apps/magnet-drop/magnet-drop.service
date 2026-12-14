@@ -1,0 +1,30 @@
+[Unit]
+Description=Magnet Drop home media web app
+After=network-online.target qbittorrent.service
+Wants=network-online.target
+[Service]
+Type=simple
+User=magnet-drop
+Group=magnet-drop
+Environment=MAGNET_DROP_CONFIG=/etc/magnet-drop.json
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=BIND=127.0.0.1
+Environment=PORT=@@port.magnet@@
+WorkingDirectory=/opt/magnet-drop
+StateDirectory=magnet-drop
+StateDirectoryMode=0700
+ExecStart=/usr/bin/python3 /opt/magnet-drop/server.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_UNIX
+UMask=0077
+[Install]
+WantedBy=multi-user.target

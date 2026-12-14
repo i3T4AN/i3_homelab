@@ -1,0 +1,269 @@
+[
+  {
+    "name": "Backup readiness",
+    "enabled": true,
+    "cron": "telegram:backups",
+    "options": {
+      "icon": "💾",
+      "folder": "Backup & recovery",
+      "tags": "telegram backups",
+      "favorite": "yes"
+    },
+    "steps": [
+      {
+        "type": "report",
+        "name": "Backup verification",
+        "as": "backup"
+      },
+      {
+        "type": "report",
+        "name": "Backup capacity forecast",
+        "as": "space"
+      },
+      {
+        "type": "service",
+        "action": "Backup publication",
+        "argument": "-",
+        "as": "pub"
+      },
+      {
+        "type": "transform",
+        "operation": "count",
+        "source": "{{pub.published}}",
+        "argument": "-",
+        "as": "sources"
+      },
+      {
+        "type": "switch",
+        "field": "backup.flag",
+        "cases": "{\"True\": \"⚠️\", \"False\": \"✅\"}",
+        "fallback": "❔",
+        "as": "icon"
+      },
+      {
+        "type": "notify",
+        "heading": "💾 Backup readiness",
+        "text": "{{icon}} {{backup.summary}}\nPublished sources · {{sources}}\n{{space.summary}}"
+      }
+    ]
+  },
+  {
+    "name": "Pi-hole activity",
+    "enabled": true,
+    "cron": "telegram:dns",
+    "options": {
+      "icon": "🛡️",
+      "folder": "Network & security",
+      "tags": "telegram dns",
+      "favorite": "yes"
+    },
+    "steps": [
+      {
+        "type": "service",
+        "action": "Pi-hole statistics",
+        "argument": "-",
+        "as": "dns"
+      },
+      {
+        "type": "switch",
+        "field": "dns.fresh",
+        "cases": "{\"True\": \"🟢 Current\"}",
+        "fallback": "⚠️ Stale or unavailable",
+        "as": "sample"
+      },
+      {
+        "type": "switch",
+        "field": "dns.total",
+        "cases": "{\"None\":\"No query sample available\"}",
+        "fallback": "Queries · {{dns.total}}\nBlocked · {{dns.blocked}}\nSample age · {{dns.age_s}} seconds",
+        "as": "stats"
+      },
+      {
+        "type": "notify",
+        "heading": "🛡️ Pi-hole activity",
+        "text": "{{sample}}\n{{stats}}"
+      }
+    ]
+  },
+  {
+    "name": "Media activity",
+    "enabled": true,
+    "cron": "telegram:media",
+    "options": {
+      "icon": "🎬",
+      "folder": "Media & downloads",
+      "tags": "telegram media",
+      "favorite": "yes"
+    },
+    "steps": [
+      {
+        "type": "service",
+        "action": "Plex streams",
+        "argument": "-",
+        "as": "plex"
+      },
+      {
+        "type": "service",
+        "action": "TV now",
+        "argument": "-",
+        "as": "tv"
+      },
+      {
+        "type": "service",
+        "action": "Plex imports",
+        "argument": "missing",
+        "as": "imports"
+      },
+      {
+        "type": "transform",
+        "operation": "count",
+        "source": "{{imports}}",
+        "argument": "-",
+        "as": "importsCount"
+      },
+      {
+        "type": "switch",
+        "field": "tv.viewers",
+        "cases": "{\"None\": \"unavailable\"}",
+        "fallback": "{{tv.viewers}}",
+        "as": "viewers"
+      },
+      {
+        "type": "notify",
+        "heading": "🎬 Media activity",
+        "text": "Plex streams · {{plex.count}}\ni3 TV viewers · {{viewers}}\nPending Plex imports · {{importsCount}}"
+      }
+    ]
+  },
+  {
+    "name": "Open issues",
+    "enabled": true,
+    "cron": "telegram:issues",
+    "options": {
+      "icon": "🚨",
+      "folder": "Network & security",
+      "tags": "telegram issues"
+    },
+    "steps": [
+      {
+        "type": "service",
+        "action": "Command Center warnings",
+        "argument": "-",
+        "as": "alerts"
+      },
+      {
+        "type": "service",
+        "action": "Sentinal incidents",
+        "argument": "-",
+        "as": "incidents"
+      },
+      {
+        "type": "transform",
+        "operation": "count",
+        "source": "{{alerts}}",
+        "argument": "-",
+        "as": "alertsCount"
+      },
+      {
+        "type": "transform",
+        "operation": "count",
+        "source": "{{incidents}}",
+        "argument": "-",
+        "as": "incidentsCount"
+      },
+      {
+        "type": "report",
+        "name": "Device offline",
+        "as": "offline"
+      },
+      {
+        "type": "notify",
+        "heading": "🚨 Open issues",
+        "text": "Command Center warnings · {{alertsCount}}\nSentinal incidents · {{incidentsCount}}\n{{offline.summary}}"
+      }
+    ]
+  },
+  {
+    "name": "Temperature check",
+    "enabled": true,
+    "cron": "telegram:temps",
+    "options": {
+      "icon": "🌡️",
+      "folder": "Hardware & storage",
+      "tags": "telegram temps",
+      "favorite": "yes"
+    },
+    "steps": [
+      {
+        "type": "report",
+        "name": "Temperature watchdog",
+        "as": "temps"
+      },
+      {
+        "type": "switch",
+        "field": "temps.readings.proxmox.celsius",
+        "cases": "{\"None\":\"unavailable\"}",
+        "fallback": "{{temps.readings.proxmox.celsius}} °C",
+        "as": "proxmox"
+      },
+      {
+        "type": "switch",
+        "field": "temps.readings.linux.celsius",
+        "cases": "{\"None\":\"unavailable\"}",
+        "fallback": "{{temps.readings.linux.celsius}} °C",
+        "as": "linux"
+      },
+      {
+        "type": "switch",
+        "field": "temps.readings.workstation.celsius",
+        "cases": "{\"None\":\"unavailable\"}",
+        "fallback": "{{temps.readings.workstation.celsius}} °C",
+        "as": "workstation"
+      },
+      {
+        "type": "switch",
+        "field": "temps.readings.pi.celsius",
+        "cases": "{\"None\":\"unavailable\"}",
+        "fallback": "{{temps.readings.pi.celsius}} °C",
+        "as": "pi"
+      },
+      {
+        "type": "notify",
+        "heading": "🌡️ Temperature check",
+        "text": "Proxmox · {{proxmox}}\nLinux · {{linux}}\nWorkstation · {{workstation}}\nPi · {{pi}}"
+      }
+    ]
+  },
+  {
+    "name": "Maintenance review",
+    "enabled": true,
+    "cron": "telegram:maintenance",
+    "options": {
+      "icon": "🔧",
+      "folder": "Maintenance",
+      "tags": "telegram maintenance"
+    },
+    "steps": [
+      {
+        "type": "report",
+        "name": "Certificate expiration",
+        "as": "certs"
+      },
+      {
+        "type": "report",
+        "name": "Update inventory",
+        "as": "updates"
+      },
+      {
+        "type": "report",
+        "name": "Deployment drift",
+        "as": "drift"
+      },
+      {
+        "type": "notify",
+        "heading": "🔧 Maintenance review",
+        "text": "🔐 {{certs.summary}}\n\n📦 {{updates.summary}}\n\n{{drift.summary}}"
+      }
+    ]
+  }
+]

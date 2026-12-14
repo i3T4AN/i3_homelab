@@ -1,0 +1,44 @@
+/* The OLED sits in the empty part of the overview hero, not in the metric grid. */
+#overview .overview-hero { display:grid; grid-template-columns:minmax(0,1fr) clamp(116px,33vw,190px); align-items:center; gap:12px; }
+.overview-copy .live-caption { margin-top:20px; }
+.frog-wrap { position:relative; min-width:0; justify-self:stretch; }
+.frog-tank {
+  --frog-accent:#62e7ac; --frog-dark:#143b30;
+  width:100%; display:grid; grid-template-rows:auto minmax(0,1fr) auto;
+  appearance:none; text-align:left; padding:9px 10px 7px; border:1px solid #28323a;
+  border-radius:13px; color:var(--frog-accent); cursor:pointer; background:#000;
+  box-shadow:0 0 0 2px #0d1117 inset,0 10px 24px #0004;
+}
+.frog-tank[data-mood="syncing"],.frog-tank[data-mood="unknown"] { --frog-accent:#82b3ee; --frog-dark:#1c2a43; }
+.frog-tank[data-mood="uneasy"] { --frog-accent:#efca7d; --frog-dark:#49391d; }
+.frog-tank[data-mood="stressed"] { --frog-accent:#ff927a; --frog-dark:#512d25; }
+.frog-tank[data-mood="critical"] { --frog-accent:#ff789a; --frog-dark:#512237; }
+.frog-tank:focus-visible { outline:2px solid var(--frog-accent); outline-offset:3px; }
+.frog-top { display:flex; align-items:center; justify-content:space-between; gap:4px; min-width:0; user-select:none; }
+.frog-name,.frog-ticker { font:700 9px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.1em; }
+.frog-name { white-space:nowrap; }
+.frog-name span { color:#78929a; }
+.frog-lights { display:flex; gap:3px; }
+.frog-lights i { display:block; width:5px; height:5px; border-radius:1px; background:var(--frog-dark); }
+.frog-lights i.lit { background:var(--frog-accent); box-shadow:0 0 5px var(--frog-dark); }
+#frog-sprite { display:block; width:100%; height:auto; margin:1px auto; image-rendering:pixelated; aspect-ratio:80/54; }
+.frog-ticker { min-width:0; overflow:hidden; color:var(--frog-accent); white-space:nowrap; border-top:1px solid var(--frog-dark); padding-top:6px; font-weight:500; letter-spacing:.03em; }
+.frog-ticker span { display:inline-block; max-width:none; }
+.frog-ticker.scroll span { animation:frog-crawl 5s linear both; }
+@keyframes frog-crawl { 0%,18%{transform:translateX(0)} 84%,100%{transform:translateX(var(--crawl-end,0px))} }
+.frog-details { position:absolute; right:0; top:calc(100% + 7px); width:min(250px,85vw); z-index:10; padding:12px;
+  color:#daf3e7; border:1px solid #2c4842; border-radius:9px; background:#091110; box-shadow:0 10px 28px #0007; font-size:12px; }
+.frog-details strong { display:block; color:#8ff0c2; text-transform:uppercase; letter-spacing:.08em; }
+.frog-details ul { margin:8px 0 0; padding-left:16px; overflow-wrap:anywhere; }
+.frog-details li+li { margin-top:4px; }
+@media(max-width:520px) {
+  #overview .overview-hero { grid-template-columns:minmax(0,1fr) clamp(112px,33vw,155px); }
+  .overview-copy h1 { font-size:clamp(25px,8vw,38px); }
+  .overview-copy .eyebrow { font-size:10px; }
+  .overview-copy .live-caption { margin-top:13px; font-size:10px; white-space:normal; }
+  .frog-tank { padding:8px 8px 6px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .frog-ticker.scroll span { animation:none; }
+  .frog-ticker { text-overflow:ellipsis; }
+}

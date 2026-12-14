@@ -1,0 +1,33 @@
+[Unit]
+Description=i3 TV on-demand private cable channels
+After=network-online.target plexmediaserver.service
+Wants=network-online.target
+ConditionPathIsMountPoint=@@path.library@@
+[Service]
+User=homelab-tv
+Group=homelab-tv
+SupplementaryGroups=media
+WorkingDirectory=/opt/homelab-tv
+Environment=TV_CONFIG=/etc/homelab-tv.json
+Environment=PYTHONDONTWRITEBYTECODE=1
+StateDirectory=homelab-tv
+StateDirectoryMode=0700
+RuntimeDirectory=homelab-tv
+RuntimeDirectoryMode=0700
+ExecStart=/usr/bin/python3 /opt/homelab-tv/server.py
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=10
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_UNIX
+[Install]
+WantedBy=multi-user.target

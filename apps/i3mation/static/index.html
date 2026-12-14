@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>i3mation · Homelab</title>
+<meta name="theme-color" content="#14141b">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="workbench.js"></script><script defer src="app.js"></script>
+</head><body>
+<form id="login" hidden>
+<img src="mark.svg" alt="" width="54"><h1>i3mation</h1><p>Sign in to your lab automations</p>
+<label>Access code<input name="code" type="password" autocomplete="current-password" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" required></label>
+<button class="primary">Unlock</button><output></output></form>
+<div id="studio" hidden>
+<header><strong><img src="mark.svg" width="35" alt="">i3mation</strong><span class="tag">HOMELAB</span>
+<nav><button id="quick">›_ Send command</button><button id="lock">Lock</button></nav></header>
+<div id="tabs"><button data-page="home">Automations</button><button data-page="editor">Builder</button><button data-page="jobs">Jobs</button></div>
+<section class="view" id="home">
+<div class="row"><h1>Automations</h1><button class="primary" id="create">＋ New automation</button></div>
+<p id="summary"></p>
+<div class="row filters"><input type="search" id="find" placeholder="Search names, tags or sections" aria-label="Filter workflows"><select id="filter" aria-label="Filter status"><option>All</option><option>Favorites</option><option>Enabled</option><option>Paused</option></select></div>
+<details id="manage"><summary>Calendar &amp; scheduling controls</summary><div id="controls"></div><div id="calendar"></div></details>
+<div id="automation-list"></div><p id="no-matches" class="empty" hidden>No automations match these filters.</p>
+<h2>Build from a recipe</h2><div id="starters"></div>
+</section>
+<section class="view" id="jobs" hidden>
+<div class="row"><h1>Jobs</h1><button id="reload">Refresh</button></div>
+<p>View active and recent runs. If a job is waiting for approval, respond in Telegram.</p>
+<h2 id="job-count">Active</h2><div id="active"></div>
+<h2>Recent runs</h2><div id="logs"></div>
+</section>
+<main data-page="editor">
+<aside id="library">
+<button class="primary" id="new">＋ &nbsp; New automation</button>
+<h2>My automations <span id="count"></span></h2><div id="saved"></div>
+<h2>Start from a recipe</h2><div id="templates"></div>
+</aside>
+<section id="editor">
+<div id="tools"><span id="state"></span><button id="undo" title="Undo last block edit">↶ Undo</button><button id="redo" title="Redo">↷</button><button id="test">Test</button><button id="run">▶ Run</button><button id="save" class="primary">Save</button></div>
+<div id="builder-errors" role="status" hidden></div><div id="debug-tools" hidden></div><div id="result" hidden></div>
+<div id="canvas"><div id="stack">
+<div class="title"><input id="name" aria-label="Automation name" maxlength="72" placeholder="Name your automation"><button id="copy" title="Duplicate automation">Copy</button><button id="remove">Delete</button></div>
+<div class="row destination"><label for="destination">Section</label><select id="destination"></select></div>
+<details id="properties"><summary>Workflow settings &amp; versions</summary><div id="properties-fields" class="inputs"></div><div class="controls wrap" id="edit-tools"></div><div id="versions"></div></details>
+<div id="trigger" class="block time"></div>
+<div id="edit-bar" class="controls wrap"></div><small id="builder-budget"></small><div id="blocks"></div>
+<button id="add">＋ &nbsp; Add a block</button>
+</div></div>
+</section>
+<aside id="palette"><h2>Block library</h2><p>Drag into the stack or tap to add.</p>
+<input id="palette-search" type="search" placeholder="Search all blocks" aria-label="Search all blocks"><div id="choices"></div><h2>Using results</h2><p>Save a query as <code>pi</code>. Check <code>pi.state</code> in a condition or write <code>{{pi.state}}</code> in a note.</p>
+</aside>
+</main></div>
+<dialog id="sender"><div class="row"><h1>Send command</h1><button id="dismiss">Close</button></div>
+<p id="send-help">Run one live diagnostic through LAPI. Results appear in Jobs.</p>
+<div class="inputs" id="options"></div>
+<label id="custom-field" hidden>Custom command
+<input id="custom-text" type="text" maxlength="2048" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type a command"></label>
+<output id="send-error" role="alert"></output><div class="row"><button id="to-builder">Add to builder</button><button id="send" class="primary">Send now</button></div></dialog>
+<dialog id="choose"><div class="row"><h1>Add a block</h1><button id="cancel">Cancel</button></div><label class="block-search">Search blocks<input id="block-search" type="search" placeholder="Plex, cooldown, backup…" autocomplete="off"></label><div id="picker"></div><p id="no-blocks" hidden>No matching blocks.</p></dialog>
+<div role="status" id="toast" hidden></div>
+</body></html>

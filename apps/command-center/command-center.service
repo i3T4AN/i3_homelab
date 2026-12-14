@@ -1,0 +1,28 @@
+[Unit]
+Description=Homelab command center
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=command-center
+Group=command-center
+WorkingDirectory=/opt/command-center
+Environment=COMMAND_CENTER_CONFIG=/etc/command-center.json
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 /opt/command-center/server.py
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+ReadWritePaths=/var/lib/command-center
+
+[Install]
+WantedBy=multi-user.target

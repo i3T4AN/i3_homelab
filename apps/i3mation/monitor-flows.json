@@ -1,0 +1,103 @@
+[
+  {
+    "name": "Alert: Sunday backup publication",
+    "cron": "0,30 * * * *",
+    "enabled": true,
+    "steps": [
+      {
+        "type": "monitor",
+        "check": "backup",
+        "config": "{\"verify_restore\":true,\"restore_start\":\"@@site.restore_start@@\"}"
+      }
+    ]
+  },
+  {
+    "name": "Alert: active storage mounts",
+    "cron": "2-59/5 * * * *",
+    "enabled": true,
+    "steps": [
+      {
+        "type": "monitor",
+        "check": "mounts"
+      }
+    ]
+  },
+  {
+    "name": "Alert: Pi-hole DNS",
+    "cron": "4-59/5 * * * *",
+    "enabled": true,
+    "steps": [
+      {
+        "type": "monitor",
+        "check": "pihole"
+      }
+    ]
+  },
+  {
+    "name": "Alert: overdue Plex import",
+    "cron": "1-59/5 * * * *",
+    "enabled": true,
+    "steps": [
+      {
+        "type": "monitor",
+        "check": "plex",
+        "config": "{\"retry_import\":true}"
+      }
+    ]
+  },
+  {
+    "name": "Alert: off-site copy overdue",
+    "cron": "11 10 * * *",
+    "enabled": true,
+    "steps": [
+      {
+        "type": "monitor",
+        "check": "offsite"
+      }
+    ]
+  },
+  {
+    "name": "Alert: qBittorrent WARP",
+    "cron": "3-59/5 * * * *",
+    "enabled": true,
+    "steps": [
+      {
+        "type": "monitor",
+        "check": "warp"
+      }
+    ]
+  },
+  {
+    "name": "Alert: Sentinal issues",
+    "cron": "0-59/5 * * * *",
+    "enabled": true,
+    "steps": [
+      {
+        "type": "monitor",
+        "check": "sentinal"
+      }
+    ]
+  },
+  {
+    "name": "Alert: uncovered Command Center warnings",
+    "cron": "2-59/5 * * * *",
+    "enabled": true,
+    "steps": [
+      {
+        "type": "monitor",
+        "check": "command"
+      }
+    ]
+  },
+  {
+    "name": "Temperature watchdog",
+    "enabled": true,
+    "cron": "*/3 * * * *",
+    "steps": [
+      {
+        "type": "monitor",
+        "check": "thermal"
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head><script src="routing.js?v=1" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09090c"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="i3">
+<title>i3</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css?v=3"><script src="app.js?v=8" defer></script>
+<link rel="stylesheet" href="navigation.css?v=2"><script src="navigation.js?v=5" defer></script></head>
+<body>
+<header class="search-header">
+<a class="logo" href="/i3nternet/" aria-label="i3 home">i<span>3</span></a>
+<form id="search-form" role="search">
+<label class="sr-only" for="query">Search offline or enter a live URL</label>
+<div class="search-box"><div data-navigation-host></div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="query" name="q" type="search" required maxlength="2048" placeholder="Search offline or enter a URL" autocomplete="off" autocapitalize="off" autocorrect="off"><button id="search-button" aria-label="Search" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button></div>
+<button class="home-search" type="submit">i3 Search</button>
+</form>
+<p class="home-caption" id="search-mode" role="status">Search your offline library. URLs open live websites.</p>
+</header>
+<main id="results-page" hidden>
+<nav id="filters" aria-label="Filter results by source">
+<button data-source="all" class="selected" aria-pressed="true">All</button><button data-source="wikipedia" aria-pressed="false">Wikipedia</button><button data-source="stackoverflow" aria-pressed="false">Stack Overflow</button><button data-source="technical" aria-pressed="false">Technical Q&amp;A</button><button data-source="docs" aria-pressed="false">Documentation</button><button data-source="saved" aria-pressed="false">Saved pages</button><button data-source="dictionary" aria-pressed="false">Wiktionary</button>
+</nav>
+<div class="result-tools"><p id="search-note" role="status" aria-live="polite"></p><label class="sr-only" for="source">Specific source</label><select id="source"><option value="all">Specific source</option></select></div>
+<div id="results" aria-busy="false"></div>
+<button id="more-results" hidden>More results</button>
+</main>
+<footer><a href="sources.html">i3nternet · Offline search</a><a href="api.html">Search API</a></footer>
+</body></html>

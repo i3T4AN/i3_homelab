@@ -1,0 +1,11 @@
+/site.toml
+/build/
+/preview/
+__pycache__/
+*.key
+*.crt
+*.pem
+.env*
+*.db
+*.sqlite*
+.DS_Store

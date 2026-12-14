@@ -1,0 +1,26 @@
+[Unit]
+Description=i3mation automation editor and scheduler
+After=network-online.target nginx.service
+Wants=network-online.target
+
+[Service]
+User=i3mation
+WorkingDirectory=/opt/i3mation
+ExecStart=/usr/bin/python3 -B /opt/i3mation/server.py
+StateDirectory=i3mation
+StateDirectoryMode=0700
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateDevices=yes
+CapabilityBoundingSet=
+UMask=0077
+TasksMax=64
+MemoryMax=192M
+LimitFSIZE=64M
+
+[Install]
+WantedBy=multi-user.target

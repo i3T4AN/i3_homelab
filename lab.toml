@@ -1,0 +1,113 @@
+# Copy to site.toml and fill locally. Never commit your copy.
+
+[address]
+router = ""
+switch = ""
+jetkvm = ""
+mac = ""
+linux = ""
+workstation = ""
+proxmox = ""
+pi = ""
+media = ""
+gateway = ""
+backup = ""
+sentinal = ""
+lapi = ""
+pi_tail = ""
+gateway_tail = ""
+jetkvm_tail = ""
+download_gateway = ""
+
+# Use integer values without quotes.
+[container]
+media = ""
+gateway = ""
+backup = ""
+sentinal = ""
+lapi = ""
+
+[user]
+mac = ""
+linux = ""
+pi = ""
+workstation = ""
+
+[site]
+timezone = ""
+network = ""
+coordinates = ""
+bot = ""
+restore_start = ""
+
+[path]
+external = ""
+sources = ""
+backup = ""
+git = ""
+media = ""
+library = ""
+archives = ""
+index = ""
+store = ""
+
+[volume]
+media = ""
+archives = ""
+backup = ""
+linux_data = ""
+linux_boot = ""
+offsite = ""
+
+[sensor]
+cpu = ""
+host_nvme = ""
+linux_nvme = ""
+workstation_nvme = ""
+
+[drive]
+media = ""
+archives = ""
+backup = ""
+offsite = ""
+spare = ""
+system = ""
+
+[library]
+films = ""
+collection = ""
+series = ""
+extra_films = ""
+extra_series = ""
+
+[directory]
+films = ""
+collection = ""
+series = ""
+extra_films = ""
+extra_series = ""
+
+[credentials]
+pin = ""
+qbit_user = ""
+qbit_password = ""
+plex_token = ""
+telegram_token = ""
+telegram_chat = ""
+
+# Use integer values without quotes.
+[port]
+command = ""
+magnet = ""
+search = ""
+kiwix = ""
+backup_ui = ""
+tv = ""
+automation = ""
+backup_agent = ""
+sentinal = ""
+lapi = ""
+plex = ""
+qbit = ""
+aria = ""
+proxmox = ""

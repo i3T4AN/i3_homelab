@@ -1,0 +1,22 @@
+[Unit]
+Description=i3nternet resumable verified archive downloads
+After=network-online.target
+Wants=network-online.target
+[Service]
+User=i3nternet
+Group=i3nternet
+WorkingDirectory=/opt/i3nternet
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 /opt/i3nternet/download.py
+Restart=on-failure
+RestartSec=30
+TimeoutStopSec=45
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=@@path.index@@ /var/lib/i3nternet
+ProtectHome=true
+PrivateTmp=true
+UMask=0027
+MemoryMax=512M
+[Install]
+WantedBy=multi-user.target

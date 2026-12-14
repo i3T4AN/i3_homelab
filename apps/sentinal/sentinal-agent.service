@@ -1,0 +1,17 @@
+[Unit]
+Description=Sentinal local security reporter
+After=network-online.target
+Wants=network-online.target
+[Service]
+ExecStart=/usr/bin/python3 -B /opt/sentinal-agent/agent.py
+StateDirectory=sentinal-agent
+StateDirectoryMode=0700
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=true
+NoNewPrivileges=true
+UMask=0077
+Restart=always
+RestartSec=10
+[Install]
+WantedBy=multi-user.target

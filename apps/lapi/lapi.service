@@ -1,0 +1,25 @@
+[Unit]
+Description=LAPI homelab API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=lapi
+WorkingDirectory=/opt/lapi
+ExecStart=/usr/bin/python3 -B /opt/lapi/server.py
+StateDirectory=lapi
+RuntimeDirectory=lapi
+Restart=on-failure
+RestartSec=4
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateDevices=true
+CapabilityBoundingSet=
+TasksMax=64
+MemoryMax=256M
+
+[Install]
+WantedBy=multi-user.target

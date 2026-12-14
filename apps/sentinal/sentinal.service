@@ -1,0 +1,18 @@
+[Unit]
+Description=Sentinal security dashboard
+After=network.target
+[Service]
+User=sentinal
+StateDirectory=sentinal
+StateDirectoryMode=0700
+WorkingDirectory=/opt/sentinal
+ExecStart=/usr/bin/python3 -B /opt/sentinal/server.py
+Restart=always
+RestartSec=5
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+NoNewPrivileges=true
+UMask=0077
+[Install]
+WantedBy=multi-user.target

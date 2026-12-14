@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" class="theme-dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090b12"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Homelab"><title>Homelab · Command Center</title>
+  <link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./apple-touch-icon.png"><link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./palette.css"><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./frog.css"><link rel="stylesheet" href="./xterm.css"><script src="./xterm.js" defer></script><script src="./xterm-fit.js" defer></script><script src="./frog.js" defer></script><script src="./app.js" defer></script><script src="./terminal.js" defer></script>
+</head>
+<body>
+  <dialog id="service-view" aria-label="Homelab app">
+    <div class="viewer-bar">
+      <button id="service-back" type="button" aria-label="Back to Command Center" title="Back to Command Center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Command Center</span></button>
+      <strong id="viewer-name"></strong>
+      <button id="viewer-lock" type="button" title="Lock Command Center" aria-label="Lock Command Center"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg></button>
+    </div>
+    <div id="viewer-note" role="status" hidden></div>
+    <iframe title="Homelab app" allow="fullscreen" allowfullscreen></iframe>
+  </dialog>
+  <div class="ambient" aria-hidden="true"></div>
+  <main id="login" class="login" hidden>
+    <div class="brand"><span class="brand-mark">H</span><span>HOMELAB <small>PRIVATE CONTROL</small></span></div>
+    <div class="login-copy"><span class="eyebrow">YOUR LAB. WITHIN REACH.</span><h1>Home,<br>from anywhere<span>.</span></h1><p>Devices, drives, and the controls that keep everything running.</p></div>
+    <form id="loginForm" class="panel login-form"><label for="code">6-digit access code</label><div class="code-row"><input id="code" name="code" type="password" inputmode="numeric" autocomplete="current-password" required maxlength="64" placeholder="••••••"><button class="primary" type="submit">Unlock</button></div><p id="loginError" role="alert"></p><div class="private-label"><span class="tiny-lock">◈</span> Private access through Tailscale</div></form>
+  </main>
+  <div id="app" hidden>
+    <header class="topbar"><a class="brand" href="./"><span class="brand-mark">H</span><span>HOMELAB <small>COMMAND CENTER</small></span></a><div class="header-controls"><span id="connection" class="connection">Connecting</span><div class="service-launcher"><button id="services-toggle" class="icon-button" type="button" aria-label="Open homelab services" aria-expanded="false" aria-controls="services-menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><g fill="currentColor"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="19" cy="19" r="2"/></g></svg></button>
+<nav id="services-menu" class="services-menu" aria-label="Homelab services" hidden><div class="services-heading">YOUR HOMELAB</div><div class="services-grid">
+<a class="service-custom" href="../backup/"><span class="service-glyph" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v7H3zM3 14h18v7H3zM6 7h2M6 17h2"/></svg></span><span>Backups</span></a>
+<a class="service-custom" href="../sentinal/"><span class="service-glyph" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 2 21 6v5q0 7-9 11Q3 18 3 11V6Z"/><path d="M6 11h3l2-4 2 9 2-5h3"/></svg></span><span>Sentinal</span></a>
+<a class="service-custom" href="../magnet/"><span class="service-glyph" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19M5 7v12h12"/></svg></span><span>Magnet Drop</span></a>
+<a class="service-custom" href="https://@@address.media@@/lapi/embedded"><span class="service-glyph" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg></span><span>LAPI</span></a>
+<a class="service-custom" href="../i3mation/"><span class="service-glyph" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="5" r="2"/><path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h11m-3-3 3 3-3 3"/></svg></span><span>i3mation</span></a>
+<a class="service-custom" href="../tv/"><span class="service-glyph" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v14H3zM7 2l5 5 5-5M9 14h6"/></svg></span><span>i3 TV</span></a>
+<a class="service-custom" href="../i3nternet/"><span class="service-glyph" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0zm-2 5 6 6"/></svg></span><span>i3nternet</span></a>
+<a href="http://@@address.media@@:@@port.plex@@/web" target="_blank" rel="noopener"><span class="service-glyph" aria-hidden="true">▶</span><span>Plex</span></a>
+<a href="http://@@address.pi_tail@@/admin/" target="_blank" rel="noopener"><span class="service-glyph" aria-hidden="true">◈</span><span>Pi-hole</span><small>Tailscale</small></a>
+<a href="http://@@address.jetkvm@@/" target="_blank" rel="noopener"><span class="service-glyph" aria-hidden="true">⌨</span><span>JetKVM</span></a>
+<a class="service-local" href="https://@@address.proxmox@@:@@port.proxmox@@/" target="_blank" rel="noopener"><span class="service-glyph" aria-hidden="true">▦</span><span>Proxmox</span><small class="lan-only">Home LAN</small></a>
+<a class="service-local" href="../qbit/" target="_blank" rel="noopener"><span class="service-glyph" aria-hidden="true">⇣</span><span>qBittorrent</span></a>
+</div></nav></div><button id="theme" class="icon-button" aria-label="Switch light or dark theme">◐</button><button id="logout" class="icon-button" aria-label="Lock dashboard" title="Lock Command Center"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg></button></div></header>
+    <div id="offline" class="offline" hidden>Connection interrupted. Showing the last known readings; reconnecting automatically.</div>
+    <main class="shell">
+      <section id="overview" class="page"><div class="page-heading overview-hero">
+        <div class="overview-copy"><div class="eyebrow">HOME / OVERVIEW</div><h1>Your lab,<br><span>at a glance.</span></h1><div class="live-caption"><span class="pulse"></span><span id="updated">Waiting for first readings</span></div></div>
+        <div class="frog-wrap">
+          <button type="button" id="frog-tank" class="frog-tank" data-mood="syncing" aria-expanded="false" aria-controls="frog-details">
+            <span class="frog-top"><span class="frog-name">FROG<span aria-hidden="true"> /</span> 01</span><span class="frog-lights" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
+            <canvas id="frog-sprite" width="80" height="54" aria-hidden="true"></canvas>
+            <span id="frog-ticker" class="frog-ticker" aria-hidden="true"><span id="frog-scroll">Syncing telemetry</span></span>
+            <span id="frog-label" class="sr-only">Cyber frog, syncing telemetry. Show health details.</span>
+          </button>
+          <div id="frog-details" class="frog-details" hidden><strong id="frog-condition">Syncing</strong><ul id="frog-issues"></ul></div>
+        </div>
+      </div>
+        <div id="metrics" class="metrics"></div><div id="overviewAllocation"></div><div id="attention"></div><div class="section-head"><h2>Systems</h2><button class="text-button" data-tab="devices">View all devices</button></div><div id="overviewDevices" class="device-grid"></div>
+        <div class="section-head"><h2>Recent activity</h2><button class="text-button" data-tab="activity">View activity</button></div><div id="overviewActivity" class="panel"></div>
+      </section>
+      <section id="devices" class="page" hidden><div class="page-heading"><div><div class="eyebrow">HOME / DEVICES</div><h1>Every system<span>.</span></h1><p>Choose a device for its health, drives, and controls.</p></div></div><div class="filters"><input id="deviceSearch" class="search" placeholder="Find a device" aria-label="Find a device"><button id="attentionFilter" class="filter-button" aria-pressed="false">Needs attention</button></div><div id="allDevices" class="device-grid"></div></section>
+      <section id="storage" class="page" hidden><div class="page-heading"><div><div class="eyebrow">HOME / STORAGE</div><h1>Room to grow<span>.</span></h1><p>Physical drives, automatically discovered across your devices.</p></div></div><div id="storageSummary" class="metrics"></div><div id="storageAllocation"></div><div class="filters"><input id="driveSearch" class="search" placeholder="Find a drive or device" aria-label="Find a drive or device"></div><div id="allDrives" class="drive-grid"></div><section id="offsiteSection" hidden><div class="section-head"><h2>Off-site backup copy</h2></div><p class="meta">Portable copy of the lab backups. Excluded from lab capacity and health totals; disconnecting it is expected.</p><div id="offsiteDrives" class="drive-grid"></div></section></section>
+      <section id="terminal" class="page" hidden>
+        <div class="page-heading terminal-heading"><div><div class="eyebrow">HOME / TERMINAL</div><h1>Your shell<span>.</span></h1><p>Connect to a device and work from here.</p></div></div>
+        <div class="panel terminal-panel">
+          <form id="terminalForm" class="terminal-toolbar"><label class="sr-only" for="terminalDevice">Device</label><select id="terminalDevice"><option value="">Choose a device</option></select><button id="terminalConnect" class="primary" type="submit">Connect</button><button id="terminalDisconnect" class="secondary" type="button" disabled>Disconnect</button></form>
+          <div class="terminal-state" role="status"><span id="terminalStatus">Choose a device to open a shell.</span><button id="terminalFocus" class="text-button" type="button">Keyboard</button></div>
+          <div id="terminalWorkspace" class="terminal-workspace" aria-label="SSH terminal"><div id="terminalScreen"></div><div id="terminalPlaceholder">Your terminal will appear here.</div></div>
+          <div id="terminalKeys" class="terminal-keys" aria-label="Terminal keyboard controls"><button type="button" id="terminalCtrl" aria-pressed="false">Ctrl</button><button type="button" data-key="tab">Tab</button><button type="button" data-key="esc">Esc</button><button type="button" data-key="up" aria-label="Up arrow">↑</button><button type="button" data-key="down" aria-label="Down arrow">↓</button><button type="button" data-key="left" aria-label="Left arrow">←</button><button type="button" data-key="right" aria-label="Right arrow">→</button><button type="button" id="terminalPaste">Paste</button></div>
+          <p class="terminal-note">Switching pages keeps your shell open. Disconnect ends it; locking Command Center ends all your shells. Unattended sessions close after 30 minutes.</p>
+        </div>
+      </section>
+      <section id="activity" class="page" hidden><div class="page-heading"><div><div class="eyebrow">HOME / ACTIVITY</div><h1>What happened<span>.</span></h1><p>Device changes, drive connections, and control requests.</p></div></div><div id="allActivity" class="panel"></div></section>
+      <footer class="footnote">Lab storage is counted once. The off-site copy drive is separate; container mounts appear in device details.</footer>
+    </main>
+    <nav class="bottom-nav" aria-label="Main navigation"><button data-tab="overview" aria-current="page" class="active"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Overview</button><button data-tab="devices"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v7H3zM3 14h18v7H3zM6 7h2M6 17h2"/></svg>Devices</button><button data-tab="storage"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13l3-9h12l3 9v7H3zM3 13h18M6 16.5h2"/></svg>Storage</button><button data-tab="terminal"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l6 6-6 6m9 0h7"/></svg>Terminal</button><button data-tab="activity"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>Activity</button></nav>
+  </div>
+  <dialog id="deviceDialog"><div id="deviceContent"></div></dialog>
+  <dialog id="confirmDialog"><div class="modal-pad"><span class="eyebrow">CONFIRM CONTROL</span><h2 id="confirmTitle"></h2><p id="confirmWarning"></p><p id="confirmError" role="alert"></p><div class="modal-actions"><button id="cancelAction" class="secondary">Cancel</button><button id="confirmAction" class="danger">Confirm restart</button></div></div></dialog>
+  <dialog id="terminalPasteDialog"><form id="terminalPasteForm" class="modal-pad"><h2>Paste into terminal</h2><label for="terminalPasteText">Text or commands</label><textarea id="terminalPasteText" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea><div class="modal-actions"><button type="button" data-close="terminalPasteDialog" class="secondary">Cancel</button><button type="submit" class="primary">Paste</button></div></form></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body></html>

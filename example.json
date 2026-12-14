@@ -1,0 +1,112 @@
+{
+  "address": {
+    "router": "192.0.2.11",
+    "switch": "192.0.2.12",
+    "jetkvm": "192.0.2.13",
+    "mac": "192.0.2.14",
+    "linux": "192.0.2.15",
+    "workstation": "192.0.2.16",
+    "proxmox": "192.0.2.17",
+    "pi": "192.0.2.18",
+    "media": "192.0.2.19",
+    "gateway": "192.0.2.20",
+    "backup": "192.0.2.21",
+    "sentinal": "192.0.2.22",
+    "lapi": "192.0.2.23",
+    "pi_tail": "192.0.2.24",
+    "gateway_tail": "192.0.2.25",
+    "jetkvm_tail": "192.0.2.26",
+    "download_gateway": "192.0.2.27"
+  },
+  "container": {
+    "media": 301,
+    "gateway": 302,
+    "backup": 303,
+    "sentinal": 304,
+    "lapi": 305
+  },
+  "user": {
+    "mac": "demo_mac",
+    "linux": "demo_linux",
+    "pi": "demo_pi",
+    "workstation": "demo_workstation"
+  },
+  "site": {
+    "timezone": "UTC",
+    "network": "192.0.2.0/24",
+    "coordinates": "0.0,0.0",
+    "bot": "example_bot",
+    "restore_start": "2030-01-06"
+  },
+  "path": {
+    "external": "/example/external",
+    "sources": "/example/sources",
+    "backup": "/example/backup",
+    "git": "/example/git",
+    "media": "/example/media",
+    "library": "/example/library",
+    "archives": "/example/archives",
+    "index": "/example/index",
+    "store": "/example/store"
+  },
+  "volume": {
+    "media": "00000000-0000-4000-8000-000000000001",
+    "archives": "00000000-0000-4000-8000-000000000002",
+    "backup": "00000000-0000-4000-8000-000000000003",
+    "linux_data": "00000000-0000-4000-8000-000000000004",
+    "linux_boot": "0000-0005",
+    "offsite": "00000000-0000-4000-8000-000000000006"
+  },
+  "sensor": {
+    "cpu": "000000000001",
+    "host_nvme": "000000000002",
+    "linux_nvme": "000000000003",
+    "workstation_nvme": "000000000004"
+  },
+  "drive": {
+    "media": "DEMO-media",
+    "archives": "DEMO-archives",
+    "backup": "DEMO-backup",
+    "offsite": "DEMO-offsite",
+    "spare": "DEMO-spare",
+    "system": "DEMO-system"
+  },
+  "library": {
+    "films": "Movies",
+    "collection": "Documentaries",
+    "series": "TV Shows",
+    "extra_films": "Short Films",
+    "extra_series": "Animation"
+  },
+  "directory": {
+    "films": "movies",
+    "collection": "documentaries",
+    "series": "tv",
+    "extra_films": "short-films",
+    "extra_series": "animation"
+  },
+  "credentials": {
+    "pin": "000000",
+    "qbit_user": "example",
+    "qbit_password": "example",
+    "plex_token": "example",
+    "telegram_token": "disabled",
+    "telegram_chat": "disabled"
+  },
+  "port": {
+    "command": 8081,
+    "magnet": 8082,
+    "search": 8083,
+    "kiwix": 8084,
+    "backup_ui": 8085,
+    "tv": 8086,
+    "automation": 8087,
+    "backup_agent": 8443,
+    "sentinal": 8444,
+    "lapi": 8445,
+    "plex": 32400,
+    "qbit": 8080,
+    "aria": 6800,
+    "proxmox": 8006
+  }
+}

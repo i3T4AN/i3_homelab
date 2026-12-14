@@ -1,0 +1,20 @@
+[Unit]
+Description=i3nternet Kiwix offline article reader
+After=network.target
+[Service]
+User=i3nternet
+Group=i3nternet
+WorkingDirectory=/opt/i3nternet
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 /opt/i3nternet/serve_library.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+LimitNOFILE=16384
+MemoryHigh=6G
+MemoryMax=8G
+[Install]
+WantedBy=multi-user.target

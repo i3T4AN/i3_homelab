@@ -1,0 +1,26 @@
+{
+  "name": "Morning lab check",
+  "enabled": true,
+  "cron": "0 8 * * *",
+  "steps": [
+    {
+      "type": "query",
+      "target": "lab",
+      "op": "health",
+      "as": "lab"
+    },
+    {
+      "type": "health_summary",
+      "field": "lab",
+      "as": "summary"
+    },
+    {
+      "type": "note",
+      "text": "{{summary}}"
+    },
+    {
+      "type": "notify",
+      "text": "{{summary}}"
+    }
+  ]
+}

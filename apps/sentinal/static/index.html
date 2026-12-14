@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0c12"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>Sentinal · Homelab</title>
+<link rel="icon" href="./icon.svg"><link rel="manifest" href="./manifest.webmanifest">
+<link rel="stylesheet" href="./style.css"><script defer src="./app.js"></script></head>
+<body>
+<header><div><img src="./icon.svg" alt="" width="36" height="36"><strong>Sentinal</strong><button id="lock" hidden>Lock</button></div></header>
+<main>
+<p role="alert" id="error" hidden></p>
+<form id="login" hidden>
+<img src="./icon.svg" width="62" height="62" alt="">
+<p class="eyebrow">HOMELAB SECURITY</p><h1>Sentinal</h1>
+<label for="code">6-digit access code</label>
+<input id="code" type="password" inputmode="numeric" autocomplete="current-password" maxlength="6" required placeholder="••••••">
+<button class="primary">Unlock</button></form>
+<section id="app" hidden>
+<div class="title"><h1 id="heading">Overview</h1><select id="range" aria-label="Report period"><option value="1">Last 24 hours</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select></div>
+<p id="updated"></p><div id="content"></div>
+<nav aria-label="Sentinal">
+<button data-tab="Overview"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Overview</button>
+<button data-tab="Devices"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v7H3zM3 14h18v7H3zM6 7h2M6 17h2"/></svg>Devices</button>
+<button data-tab="Network"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v5H9zM12 8v5M5 16v-3h14v3M2 16h6v5H2zM16 16h6v5h-6z"/></svg>Network</button>
+<button data-tab="Reports"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h10l4 4v14H5zM9 16v-3m3 3V9m3 7v-5"/></svg>Reports</button>
+</nav>
+</section></main></body></html>

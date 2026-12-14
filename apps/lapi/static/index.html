@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0c12"><title>LAPI · Lab API</title>
+<link rel="stylesheet" href="xterm.css"><link rel="stylesheet" href="style.css">
+<script src="xterm.js" defer></script><script src="xterm-fit.js" defer></script>
+<script src="app.js" defer></script><script src="shell.js" defer></script></head>
+<body>
+<header><div><a href="https://@@address.media@@/command/" aria-label="Back to Command Center">‹</a>
+<strong><b>&lt;/&gt;</b> LAPI</strong><small id="version">Connecting</small><button id="lock" hidden>Lock</button></div></header>
+<main>
+<section id="login">
+<p class="label">HOMELAB</p><h1>Lab API</h1>
+<form id="signin"><label for="token">6-digit access code</label>
+<input id="token" type="password" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" autocomplete="one-time-code" required placeholder="••••••">
+<button class="primary">Unlock</button></form>
+</section>
+<p id="error" role="alert"></p>
+<div id="console" hidden>
+<section id="overview"><div class="row"><h1>Overview</h1><button id="refresh">Refresh</button></div>
+<div class="metrics"><article><strong id="count">–</strong>Online</article><article><strong id="units">–</strong>Services</article><article><strong id="role">–</strong>Access</article></div>
+<p id="refreshed" class="note" role="status"></p><h2>Device registry</h2><div id="devices"></div></section>
+<section id="shells" hidden>
+<div class="row"><h1>Device shells</h1><small id="shellCount"></small></div>
+<label for="host">Target device</label>
+<form id="connect" class="row">
+<select id="host" required aria-label="Device"></select>
+<button id="openShell" class="primary" disabled>Connect</button>
+<button id="disconnect" type="button" hidden>Disconnect</button>
+</form>
+<p id="selection" role="status"></p>
+<p id="privilege" hidden>Root access · Commands can change the entire system.</p>
+<div id="terminalBox">
+<div class="row"><span id="shellState" role="status">Loading devices…</span><small id="address"></small></div>
+<div id="screen" hidden></div>
+<div id="idle"><strong aria-hidden="true">›_</strong><p>Choose a device and connect to start a shell.</p></div>
+<div id="keys" hidden><button data-key="interrupt">Ctrl C</button><button data-key="tab">Tab</button><button data-key="esc">Esc</button><button data-key="up" aria-label="Previous command">↑</button><button data-key="down" aria-label="Next command">↓</button></div>
+</div>
+<p class="note">Wait for the prompt before typing. Lock closes your shells. Idle sessions end after about 30 minutes.</p>
+<details><summary>CLI and MCP</summary><p>List devices with <code>lapi lab shell</code>. Use the command below to open the selected device on the Mac.</p><pre id="example"></pre><button id="showTools">View MCP tools</button></details>
+</section>
+<section id="reference" hidden><h1>API guide</h1>
+<p>GET <code>v1</code> returns version and operations. Send JSON to <code>POST /lapi/v1/run</code> with <code>Authorization: Bearer &lt;key&gt;</code>.</p>
+<pre>{"target":"pi","op":"status"}</pre>
+<div id="ops"></div>
+<h2>Try a query</h2><form id="run"><div class="row"><select id="target" aria-label="Target"></select><select id="operation" aria-label="Operation"></select><button>Run</button></div><div id="archive-fields" class="row" hidden><label>Search terms <input id="archive-query" maxlength="200" disabled></label><label>Source or group <input id="archive-source" maxlength="100" value="all" disabled></label></div></form>
+<pre id="result" hidden></pre>
+<h2>Device shells</h2>
+<p>Run <code>lapi lab shell</code> to list targets or <code>lapi pi shell</code> to connect. The Mac uses its dedicated shell key. Other clients can enter the shared code. Press Ctrl-] to disconnect. Proxmox and container shells have root access.</p>
+<p>With a dedicated shell key, POST <code>{"op":"connect"}</code> to <code>v1/terminal</code> using that key as bearer. Alternatively POST <code>v1/login</code> with the code and <code>terminal</code> set to true. Use the returned one-hour bearer only for <code>v1/terminal</code> and <code>v1/logout</code>. Read and operator keys cannot open shells.</p>
+<pre>{"op":"list"}
+{"op":"open","target":"pi","cols":80,"rows":24}
+{"op":"read","id":"…","cursor":0}
+{"op":"input","id":"…","data":"cHdkCg=="}
+{"op":"resize","id":"…","cols":100,"rows":30}
+{"op":"close","id":"…"}</pre>
+<p>Use the id from open. Decode output from base64 and pass the returned cursor to the next read. Send base64 input in chunks of up to 2048 bytes. POST an empty JSON object to v1/logout to close all shells for that login.</p>
+<h2>i3mation</h2>
+<p>Open <a href="https://@@address.media@@/i3mation/">the automation editor</a> or use an automation key with <code>POST v1/automation</code>. Use <code>catalog</code>, <code>list</code> and <code>history</code> to inspect the lab. Test a flow with <code>preview</code>. Use <code>jobs</code> for active runs. Change schedules with <code>toggle</code> and enabled. Pause, resume or stop a job using its run number. Send a fixed device diagnostic with <code>send</code>, target and command. All changes and device commands require confirmation. Send the current id and rev for changes to a saved flow.</p>
+<pre>lapi i3mation jobs
+lapi i3mation send --json '{"target":"pi","command":"hostname"}' --confirm
+lapi i3mation list
+lapi i3mation catalog
+{"op":"preview","flow":{"name":"Pi check","enabled":false,"cron":"","steps":[{"type":"query","target":"pi","op":"status","as":"pi"}]}}</pre>
+<p>MCP uses <code>lab_automation</code> with <code>op</code> and a <code>data</code> object. Store the dedicated key in <code>~/.config/lapi/mac-automation</code>.</p>
+<h2>Access management</h2><p>Owner only. POST <code>v1/access</code> with op <code>clients</code>, <code>audit</code>, <code>issue</code> (name and role), or <code>revoke</code> (id and confirm true). Operator restarts also require confirm true. Never retry a timed-out restart without checking status.</p></section>
+<section id="setup" hidden><h1>Connect tools</h1>
+<h2>01 · Client</h2><p>Download the Python 3.9+ client. Place the verified public certificate and a dedicated read key under <code>~/.config/lapi/</code>. Get the certificate from the control Mac or use the download after checking its fingerprint.</p>
+<div class="row"><a href="client.py" download>CLI + MCP ↓</a><a href="server.crt" download>Certificate ↓</a></div>
+<pre>mkdir -p ~/.local/bin ~/.config/lapi
+install -m755 client.py ~/.local/bin/lapi
+install -m600 server.crt ~/.config/lapi/
+python3 -c 'import getpass,pathlib,os; os.umask(0o077); (pathlib.Path.home()/".config/lapi/token").open("x").write(getpass.getpass("Key: "))'
+export PATH="$HOME/.local/bin:$PATH"
+lapi lab health
+lapi plex storage
+lapi backup verify</pre>
+<h2>02 · MCP</h2><p>Use stdio. Merge the downloaded entry into your client config, or register with Codex. Use an absolute executable path if needed.</p>
+<details id="shellGuide"><summary>Shell tools · 6</summary>
+<p>The configured Mac uses a dedicated key without a PIN prompt. Revoke <code>mac-shell</code> in Access to end its sessions. Keep that key out of chat and MCP JSON.</p>
+<pre>lab_shell_list()
+lab_shell_open(target="pi", confirm=true)
+lab_shell_read(id)
+lab_shell_input(id, text="hostname\n", confirm=true)
+lab_shell_read(id)
+lab_shell_close(id)</pre>
+<p>Use the id returned by open. Wait for a prompt before sending input. For interactive programs, <code>lab_shell_resize(id, cols, rows)</code> changes the terminal dimensions.</p></details>
+<a href="mcp.json" download>MCP configuration ↓</a>
+<pre>codex mcp add lapi -- "$HOME/.local/bin/lapi" --mcp</pre>
+<h2>03 · Agent skill</h2><p>Place SKILL.md under <code>~/.codex/skills/lapi/</code>. Start a new session to discover it.</p>
+<a href="SKILL.md" download>Skill and instructions ↓</a></section>
+<section id="access" hidden><h1>Access</h1><p>Read keys can query telemetry. Operators can also read service journals and restart selected services.</p>
+<form id="issue"><div class="row"><input id="name" aria-label="Client name" placeholder="Client name" required maxlength="32" pattern="[a-zA-Z0-9_\-]+"><select id="scope" aria-label="Role"><option>read</option><option>operator</option><option>automation</option></select><button>Issue</button></div></form>
+<pre id="issued" hidden></pre><div id="clients"></div>
+<h2>Recent requests</h2><div id="audit"></div></section>
+<nav aria-label="LAPI"><button data-tab="overview"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Lab</button><button data-tab="shells"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l6 6-6 6m9 0h7"/></svg>Shells</button><button data-tab="reference"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>API</button><button data-tab="setup"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Tools</button><button data-tab="access" hidden><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a5 5 0 1 1 10 0 5 5 0 0 1-10 0m1 3L3 21H2v-4l3-3h3v-3h3l1-1"/></svg>Access</button></nav>
+</div></main></body></html>

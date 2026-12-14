@@ -1,0 +1,20 @@
+[Unit]
+Description=i3nternet offline knowledge portal
+After=network.target
+[Service]
+User=i3nternet
+Group=i3nternet
+WorkingDirectory=/opt/i3nternet
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 /opt/i3nternet/server.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=-@@path.index@@/state
+PrivateTmp=true
+UMask=0027
+MemoryMax=256M
+[Install]
+WantedBy=multi-user.target

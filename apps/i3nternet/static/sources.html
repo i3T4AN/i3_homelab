@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><script src="routing.js?v=1" defer></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#09090c"><title>Sources · i3</title><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=4"><link rel="stylesheet" href="sources.css"><script src="sources.js?v=5" defer></script><link rel="stylesheet" href="navigation.css?v=2"><script src="navigation.js?v=5" defer></script></head>
+<body class="sources-page"><header class="sources-header"><a class="logo" href="/i3nternet/" aria-label="Back to i3 search">i<span>3</span></a><a href="/i3nternet/">Back to search</a></header>
+<main class="sources-main"><h1>Sources</h1><p class="sources-intro">Your offline library and download progress.</p>
+<section class="sources-overview" aria-label="Download summary"><p id="summary" role="status" aria-live="polite">Loading sources…</p><progress id="overall-progress" max="1" value="0" aria-label="Total download progress"></progress><p id="transfer"></p><p id="drive"></p></section>
+<p id="connection" class="connection" role="status" hidden></p>
+<div class="sources-tools"><label class="sr-only" for="find-source">Find a source</label><input id="find-source" type="search" placeholder="Find a source…" autocomplete="off"><label class="sr-only" for="source-status">Filter by status</label><select id="source-status"><option value="all">All sources</option><option value="pending">Not ready yet</option><option value="ready">Ready</option></select></div>
+<p id="source-count" class="source-count"></p><div id="sources-list"></div><p id="sources-empty" hidden>No sources match.</p>
+</main><footer><span>i3nternet · Sources</span><span>Updates every 5 seconds</span></footer></body></html>

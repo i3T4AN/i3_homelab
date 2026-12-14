@@ -1,0 +1,2502 @@
+[
+  {
+    "id": "wikipedia_en_all",
+    "category": "wikipedia",
+    "title": "Wikipedia",
+    "filename": "wikipedia_en_all_maxi_2026-08.zim",
+    "edition": "2026-08",
+    "size": 127418088448,
+    "metalink": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_en_all_maxi_2026-08.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "stackoverflow.com_en_all",
+    "category": "stackoverflow",
+    "title": "Stack Overflow",
+    "filename": "stackoverflow.com_en_all_2026-07.zim",
+    "edition": "2026-07",
+    "size": 114855633920,
+    "metalink": "https://lb.download.kiwix.org/zim/stack_exchange/stackoverflow.com_en_all_2026-07.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_html",
+    "category": "docs",
+    "title": "HTML Docs",
+    "filename": "devdocs_en_html_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1722368,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_html_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_javascript",
+    "category": "docs",
+    "title": "JavaScript Docs",
+    "filename": "devdocs_en_javascript_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2641920,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_javascript_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_css",
+    "category": "docs",
+    "title": "CSS Docs",
+    "filename": "devdocs_en_css_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2733056,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_css_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_python",
+    "category": "docs",
+    "title": "Python Docs",
+    "filename": "devdocs_en_python_2026-10.zim",
+    "edition": "2026-10",
+    "size": 4775936,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_python_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_man",
+    "category": "docs",
+    "title": "Linux man pages Docs",
+    "filename": "devdocs_en_man_2026-10.zim",
+    "edition": "2026-10",
+    "size": 29591552,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_man_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_sanctuary-type-classes",
+    "category": "docs",
+    "title": "Sanctuary Type Classes Docs",
+    "filename": "devdocs_en_sanctuary-type-classes_2026-05.zim",
+    "edition": "2026-05",
+    "size": 317440,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_sanctuary-type-classes_2026-05.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_sanctuary-def",
+    "category": "docs",
+    "title": "Sanctuary Def Docs",
+    "filename": "devdocs_en_sanctuary-def_2026-10.zim",
+    "edition": "2026-10",
+    "size": 318464,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_sanctuary-def_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_markdown",
+    "category": "docs",
+    "title": "Markdown Docs",
+    "filename": "devdocs_en_markdown_2026-10.zim",
+    "edition": "2026-10",
+    "size": 333824,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_markdown_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_q",
+    "category": "docs",
+    "title": "Q Docs",
+    "filename": "devdocs_en_q_2026-10.zim",
+    "edition": "2026-10",
+    "size": 336896,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_q_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_bower",
+    "category": "docs",
+    "title": "Bower Docs",
+    "filename": "devdocs_en_bower_2026-10.zim",
+    "edition": "2026-10",
+    "size": 336896,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_bower_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_moment-timezone",
+    "category": "docs",
+    "title": "Moment.js Timezone Docs",
+    "filename": "devdocs_en_moment-timezone_2026-06.zim",
+    "edition": "2026-06",
+    "size": 337920,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_moment-timezone_2026-06.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_redux",
+    "category": "docs",
+    "title": "Redux Docs",
+    "filename": "devdocs_en_redux_2026-10.zim",
+    "edition": "2026-10",
+    "size": 338944,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_redux_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_fluture",
+    "category": "docs",
+    "title": "Fluture Docs",
+    "filename": "devdocs_en_fluture_2026-10.zim",
+    "edition": "2026-10",
+    "size": 340992,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_fluture_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_underscore",
+    "category": "docs",
+    "title": "Underscore.js Docs",
+    "filename": "devdocs_en_underscore_2026-10.zim",
+    "edition": "2026-10",
+    "size": 340992,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_underscore_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_async",
+    "category": "docs",
+    "title": "Async Docs",
+    "filename": "devdocs_en_async_2026-05.zim",
+    "edition": "2026-05",
+    "size": 347136,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_async_2026-05.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_axios",
+    "category": "docs",
+    "title": "Axios Docs",
+    "filename": "devdocs_en_axios_2026-11.zim",
+    "edition": "2026-11",
+    "size": 348160,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_axios_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_liquid",
+    "category": "docs",
+    "title": "Liquid Docs",
+    "filename": "devdocs_en_liquid_2026-10.zim",
+    "edition": "2026-10",
+    "size": 351232,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_liquid_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_modernizr",
+    "category": "docs",
+    "title": "Modernizr Docs",
+    "filename": "devdocs_en_modernizr_2026-10.zim",
+    "edition": "2026-10",
+    "size": 352256,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_modernizr_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_jasmine",
+    "category": "docs",
+    "title": "Jasmine Docs",
+    "filename": "devdocs_en_jasmine_2026-10.zim",
+    "edition": "2026-10",
+    "size": 353280,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_jasmine_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_handlebars",
+    "category": "docs",
+    "title": "Handlebars.js Docs",
+    "filename": "devdocs_en_handlebars_2026-10.zim",
+    "edition": "2026-10",
+    "size": 354304,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_handlebars_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_requests",
+    "category": "docs",
+    "title": "Requests Docs",
+    "filename": "devdocs_en_requests_2026-10.zim",
+    "edition": "2026-10",
+    "size": 355328,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_requests_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_pug",
+    "category": "docs",
+    "title": "Pug Docs",
+    "filename": "devdocs_en_pug_2026-10.zim",
+    "edition": "2026-10",
+    "size": 356352,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_pug_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_sanctuary",
+    "category": "docs",
+    "title": "Sanctuary Docs",
+    "filename": "devdocs_en_sanctuary_2026-10.zim",
+    "edition": "2026-10",
+    "size": 357376,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_sanctuary_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_backbone",
+    "category": "docs",
+    "title": "Backbone.js Docs",
+    "filename": "devdocs_en_backbone_2026-10.zim",
+    "edition": "2026-10",
+    "size": 358400,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_backbone_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_sinon",
+    "category": "docs",
+    "title": "Sinon.JS Docs",
+    "filename": "devdocs_en_sinon_2026-10.zim",
+    "edition": "2026-10",
+    "size": 361472,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_sinon_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_less",
+    "category": "docs",
+    "title": "Less Docs",
+    "filename": "devdocs_en_less_2026-10.zim",
+    "edition": "2026-10",
+    "size": 366592,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_less_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_chai",
+    "category": "docs",
+    "title": "Chai Docs",
+    "filename": "devdocs_en_chai_2026-10.zim",
+    "edition": "2026-10",
+    "size": 369664,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_chai_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_kubectl",
+    "category": "docs",
+    "title": "Kubectl Docs",
+    "filename": "devdocs_en_kubectl_2026-10.zim",
+    "edition": "2026-10",
+    "size": 369664,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_kubectl_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_lodash",
+    "category": "docs",
+    "title": "lodash Docs",
+    "filename": "devdocs_en_lodash_2026-10.zim",
+    "edition": "2026-10",
+    "size": 370688,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_lodash_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_coffeescript",
+    "category": "docs",
+    "title": "CoffeeScript Docs",
+    "filename": "devdocs_en_coffeescript_2026-10.zim",
+    "edition": "2026-10",
+    "size": 371712,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_coffeescript_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_joi",
+    "category": "docs",
+    "title": "Joi Docs",
+    "filename": "devdocs_en_joi_2026-10.zim",
+    "edition": "2026-10",
+    "size": 375808,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_joi_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_minitest",
+    "category": "docs",
+    "title": "Ruby / Minitest Docs",
+    "filename": "devdocs_en_minitest_2026-10.zim",
+    "edition": "2026-10",
+    "size": 377856,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_minitest_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_vuex",
+    "category": "docs",
+    "title": "Vuex Docs",
+    "filename": "devdocs_en_vuex_2026-08.zim",
+    "edition": "2026-08",
+    "size": 381952,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_vuex_2026-08.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_hapi",
+    "category": "docs",
+    "title": "Hapi Docs",
+    "filename": "devdocs_en_hapi_2026-10.zim",
+    "edition": "2026-10",
+    "size": 381952,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_hapi_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_relay",
+    "category": "docs",
+    "title": "Relay Docs",
+    "filename": "devdocs_en_relay_2026-10.zim",
+    "edition": "2026-10",
+    "size": 381952,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_relay_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_grunt",
+    "category": "docs",
+    "title": "Grunt Docs",
+    "filename": "devdocs_en_grunt_2026-10.zim",
+    "edition": "2026-10",
+    "size": 382976,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_grunt_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_ramda",
+    "category": "docs",
+    "title": "Ramda Docs",
+    "filename": "devdocs_en_ramda_2026-10.zim",
+    "edition": "2026-10",
+    "size": 386048,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_ramda_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_jq",
+    "category": "docs",
+    "title": "jq Docs",
+    "filename": "devdocs_en_jq_2026-10.zim",
+    "edition": "2026-10",
+    "size": 386048,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_jq_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_requirejs",
+    "category": "docs",
+    "title": "RequireJS Docs",
+    "filename": "devdocs_en_requirejs_2026-10.zim",
+    "edition": "2026-10",
+    "size": 389120,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_requirejs_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_immutable",
+    "category": "docs",
+    "title": "Immutable.js Docs",
+    "filename": "devdocs_en_immutable_2026-10.zim",
+    "edition": "2026-10",
+    "size": 394240,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_immutable_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_puppeteer",
+    "category": "docs",
+    "title": "Puppeteer Docs",
+    "filename": "devdocs_en_puppeteer_2026-10.zim",
+    "edition": "2026-10",
+    "size": 396288,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_puppeteer_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_nix",
+    "category": "docs",
+    "title": "Nix Docs",
+    "filename": "devdocs_en_nix_2026-10.zim",
+    "edition": "2026-10",
+    "size": 401408,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_nix_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_jsdoc",
+    "category": "docs",
+    "title": "JSDoc Docs",
+    "filename": "devdocs_en_jsdoc_2026-10.zim",
+    "edition": "2026-10",
+    "size": 403456,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_jsdoc_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_moment",
+    "category": "docs",
+    "title": "Moment.js Docs",
+    "filename": "devdocs_en_moment_2026-10.zim",
+    "edition": "2026-10",
+    "size": 406528,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_moment_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_cyclejs",
+    "category": "docs",
+    "title": "Cycle.js Docs",
+    "filename": "devdocs_en_cyclejs_2026-10.zim",
+    "edition": "2026-10",
+    "size": 406528,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_cyclejs_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_marionette",
+    "category": "docs",
+    "title": "Marionette.js Docs",
+    "filename": "devdocs_en_marionette_2026-10.zim",
+    "edition": "2026-10",
+    "size": 407552,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_marionette_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_leaflet",
+    "category": "docs",
+    "title": "Leaflet Docs",
+    "filename": "devdocs_en_leaflet_2026-05.zim",
+    "edition": "2026-05",
+    "size": 413696,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_leaflet_2026-05.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_bottle",
+    "category": "docs",
+    "title": "Bottle Docs",
+    "filename": "devdocs_en_bottle_2026-10.zim",
+    "edition": "2026-10",
+    "size": 421888,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_bottle_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_koa",
+    "category": "docs",
+    "title": "Koa Docs",
+    "filename": "devdocs_en_koa_2026-10.zim",
+    "edition": "2026-10",
+    "size": 421888,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_koa_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_react-bootstrap",
+    "category": "docs",
+    "title": "React Bootstrap Docs",
+    "filename": "devdocs_en_react-bootstrap_2026-10.zim",
+    "edition": "2026-10",
+    "size": 422912,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_react-bootstrap_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_enzyme",
+    "category": "docs",
+    "title": "Enzyme Docs",
+    "filename": "devdocs_en_enzyme_2026-10.zim",
+    "edition": "2026-10",
+    "size": 423936,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_enzyme_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_xslt-xpath",
+    "category": "docs",
+    "title": "XSLT & XPath Docs",
+    "filename": "devdocs_en_xslt-xpath_2026-10.zim",
+    "edition": "2026-10",
+    "size": 428032,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_xslt-xpath_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_lua",
+    "category": "docs",
+    "title": "Lua Docs",
+    "filename": "devdocs_en_lua_2026-11.zim",
+    "edition": "2026-11",
+    "size": 429056,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_lua_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_rack",
+    "category": "docs",
+    "title": "Ruby / Rack Docs",
+    "filename": "devdocs_en_rack_2026-10.zim",
+    "edition": "2026-10",
+    "size": 434176,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_rack_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_clojure",
+    "category": "docs",
+    "title": "Clojure Docs",
+    "filename": "devdocs_en_clojure_2026-08.zim",
+    "edition": "2026-08",
+    "size": 436224,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_clojure_2026-08.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_bazel",
+    "category": "docs",
+    "title": "Bazel Docs",
+    "filename": "devdocs_en_bazel_2026-10.zim",
+    "edition": "2026-10",
+    "size": 436224,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_bazel_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_twig",
+    "category": "docs",
+    "title": "Twig Docs",
+    "filename": "devdocs_en_twig_2026-10.zim",
+    "edition": "2026-10",
+    "size": 437248,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_twig_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_composer",
+    "category": "docs",
+    "title": "Composer Docs",
+    "filename": "devdocs_en_composer_2026-10.zim",
+    "edition": "2026-10",
+    "size": 438272,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_composer_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_express",
+    "category": "docs",
+    "title": "Express Docs",
+    "filename": "devdocs_en_express_2026-11.zim",
+    "edition": "2026-11",
+    "size": 444416,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_express_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_jinja",
+    "category": "docs",
+    "title": "Jinja Docs",
+    "filename": "devdocs_en_jinja_2026-10.zim",
+    "edition": "2026-10",
+    "size": 447488,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_jinja_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_prettier",
+    "category": "docs",
+    "title": "Prettier Docs",
+    "filename": "devdocs_en_prettier_2026-10.zim",
+    "edition": "2026-10",
+    "size": 449536,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_prettier_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_qunit",
+    "category": "docs",
+    "title": "QUnit Docs",
+    "filename": "devdocs_en_qunit_2026-10.zim",
+    "edition": "2026-10",
+    "size": 450560,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_qunit_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_click",
+    "category": "docs",
+    "title": "click Docs",
+    "filename": "devdocs_en_click_2026-10.zim",
+    "edition": "2026-10",
+    "size": 453632,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_click_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_i3",
+    "category": "docs",
+    "title": "i3 Docs",
+    "filename": "devdocs_en_i3_2026-11.zim",
+    "edition": "2026-11",
+    "size": 454656,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_i3_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_falcon",
+    "category": "docs",
+    "title": "Falcon Docs",
+    "filename": "devdocs_en_falcon_2026-10.zim",
+    "edition": "2026-10",
+    "size": 457728,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_falcon_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_esbuild",
+    "category": "docs",
+    "title": "esbuild Docs",
+    "filename": "devdocs_en_esbuild_2026-10.zim",
+    "edition": "2026-10",
+    "size": 458752,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_esbuild_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_jqueryui",
+    "category": "docs",
+    "title": "jQuery UI Docs",
+    "filename": "devdocs_en_jqueryui_2026-10.zim",
+    "edition": "2026-10",
+    "size": 463872,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_jqueryui_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_jekyll",
+    "category": "docs",
+    "title": "Jekyll Docs",
+    "filename": "devdocs_en_jekyll_2026-10.zim",
+    "edition": "2026-10",
+    "size": 474112,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_jekyll_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_knockout",
+    "category": "docs",
+    "title": "Knockout.js Docs",
+    "filename": "devdocs_en_knockout_2026-11.zim",
+    "edition": "2026-11",
+    "size": 482304,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_knockout_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_nokogiri",
+    "category": "docs",
+    "title": "Nokogiri Docs",
+    "filename": "devdocs_en_nokogiri_2026-10.zim",
+    "edition": "2026-10",
+    "size": 483328,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_nokogiri_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_graphite",
+    "category": "docs",
+    "title": "Graphite Docs",
+    "filename": "devdocs_en_graphite_2026-10.zim",
+    "edition": "2026-10",
+    "size": 487424,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_graphite_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_trio",
+    "category": "docs",
+    "title": "Trio Docs",
+    "filename": "devdocs_en_trio_2026-10.zim",
+    "edition": "2026-10",
+    "size": 489472,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_trio_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_phpunit",
+    "category": "docs",
+    "title": "PHPUnit Docs",
+    "filename": "devdocs_en_phpunit_2026-10.zim",
+    "edition": "2026-10",
+    "size": 489472,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_phpunit_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_reactivex",
+    "category": "docs",
+    "title": "ReactiveX Docs",
+    "filename": "devdocs_en_reactivex_2026-10.zim",
+    "edition": "2026-10",
+    "size": 490496,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_reactivex_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_zig",
+    "category": "docs",
+    "title": "Zig Docs",
+    "filename": "devdocs_en_zig_2026-11.zim",
+    "edition": "2026-11",
+    "size": 490496,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_zig_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_react-router",
+    "category": "docs",
+    "title": "React Router Docs",
+    "filename": "devdocs_en_react-router_2026-10.zim",
+    "edition": "2026-10",
+    "size": 497664,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_react-router_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_date-fns",
+    "category": "docs",
+    "title": "date-fns Docs",
+    "filename": "devdocs_en_date-fns_2026-10.zim",
+    "edition": "2026-10",
+    "size": 499712,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_date-fns_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_werkzeug",
+    "category": "docs",
+    "title": "Werkzeug Docs",
+    "filename": "devdocs_en_werkzeug_2026-10.zim",
+    "edition": "2026-10",
+    "size": 502784,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_werkzeug_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_bluebird",
+    "category": "docs",
+    "title": "Bluebird Docs",
+    "filename": "devdocs_en_bluebird_2026-10.zim",
+    "edition": "2026-10",
+    "size": 506880,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_bluebird_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_padrino",
+    "category": "docs",
+    "title": "Padrino Docs",
+    "filename": "devdocs_en_padrino_2026-10.zim",
+    "edition": "2026-10",
+    "size": 507904,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_padrino_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_apache-pig",
+    "category": "docs",
+    "title": "Apache Pig Docs",
+    "filename": "devdocs_en_apache-pig_2026-10.zim",
+    "edition": "2026-10",
+    "size": 517120,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_apache-pig_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_vue-router",
+    "category": "docs",
+    "title": "Vue Router Docs",
+    "filename": "devdocs_en_vue-router_2026-10.zim",
+    "edition": "2026-10",
+    "size": 524288,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_vue-router_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_vite",
+    "category": "docs",
+    "title": "Vite Docs",
+    "filename": "devdocs_en_vite_2026-10.zim",
+    "edition": "2026-10",
+    "size": 525312,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_vite_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_jquerymobile",
+    "category": "docs",
+    "title": "jQuery Mobile Docs",
+    "filename": "devdocs_en_jquerymobile_2026-10.zim",
+    "edition": "2026-10",
+    "size": 526336,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_jquerymobile_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_sequelize",
+    "category": "docs",
+    "title": "Sequelize Docs",
+    "filename": "devdocs_en_sequelize_2026-10.zim",
+    "edition": "2026-10",
+    "size": 533504,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_sequelize_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_svelte",
+    "category": "docs",
+    "title": "Svelte Docs",
+    "filename": "devdocs_en_svelte_2026-10.zim",
+    "edition": "2026-10",
+    "size": 544768,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_svelte_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_vulkan",
+    "category": "docs",
+    "title": "Vulkan Docs",
+    "filename": "devdocs_en_vulkan_2026-10.zim",
+    "edition": "2026-10",
+    "size": 546816,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_vulkan_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_vagrant",
+    "category": "docs",
+    "title": "Vagrant Docs",
+    "filename": "devdocs_en_vagrant_2026-10.zim",
+    "edition": "2026-10",
+    "size": 553984,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_vagrant_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_pygame",
+    "category": "docs",
+    "title": "Pygame Docs",
+    "filename": "devdocs_en_pygame_2026-10.zim",
+    "edition": "2026-10",
+    "size": 556032,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_pygame_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_bash",
+    "category": "docs",
+    "title": "Bash Docs",
+    "filename": "devdocs_en_bash_2026-10.zim",
+    "edition": "2026-10",
+    "size": 572416,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_bash_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_htmx",
+    "category": "docs",
+    "title": "htmx Docs",
+    "filename": "devdocs_en_htmx_2026-10.zim",
+    "edition": "2026-10",
+    "size": 574464,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_htmx_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_jest",
+    "category": "docs",
+    "title": "Jest Docs",
+    "filename": "devdocs_en_jest_2026-10.zim",
+    "edition": "2026-10",
+    "size": 575488,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_jest_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_babel",
+    "category": "docs",
+    "title": "Babel Docs",
+    "filename": "devdocs_en_babel_2026-10.zim",
+    "edition": "2026-10",
+    "size": 578560,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_babel_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_opentsdb",
+    "category": "docs",
+    "title": "OpenTSDB Docs",
+    "filename": "devdocs_en_opentsdb_2026-10.zim",
+    "edition": "2026-10",
+    "size": 581632,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_opentsdb_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_flow",
+    "category": "docs",
+    "title": "Flow Docs",
+    "filename": "devdocs_en_flow_2026-10.zim",
+    "edition": "2026-10",
+    "size": 595968,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_flow_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_fish",
+    "category": "docs",
+    "title": "Fish Docs",
+    "filename": "devdocs_en_fish_2026-10.zim",
+    "edition": "2026-10",
+    "size": 595968,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_fish_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_nginx-lua-module",
+    "category": "docs",
+    "title": "nginx / Lua Module Docs",
+    "filename": "devdocs_en_nginx-lua-module_2026-08.zim",
+    "edition": "2026-08",
+    "size": 599040,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_nginx-lua-module_2026-08.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_mongoose",
+    "category": "docs",
+    "title": "Mongoose Docs",
+    "filename": "devdocs_en_mongoose_2026-10.zim",
+    "edition": "2026-10",
+    "size": 600064,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_mongoose_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_tailwindcss",
+    "category": "docs",
+    "title": "Tailwind CSS Docs",
+    "filename": "devdocs_en_tailwindcss_2026-11.zim",
+    "edition": "2026-11",
+    "size": 600064,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_tailwindcss_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_django-rest-framework",
+    "category": "docs",
+    "title": "Django REST Framework Docs",
+    "filename": "devdocs_en_django-rest-framework_2026-10.zim",
+    "edition": "2026-10",
+    "size": 600064,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_django-rest-framework_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_yarn",
+    "category": "docs",
+    "title": "Yarn Docs",
+    "filename": "devdocs_en_yarn_2026-10.zim",
+    "edition": "2026-10",
+    "size": 608256,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_yarn_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_gnu-cobol",
+    "category": "docs",
+    "title": "GnuCOBOL Docs",
+    "filename": "devdocs_en_gnu-cobol_2026-10.zim",
+    "edition": "2026-10",
+    "size": 614400,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_gnu-cobol_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_gnu-make",
+    "category": "docs",
+    "title": "GNU Make Docs",
+    "filename": "devdocs_en_gnu-make_2026-10.zim",
+    "edition": "2026-10",
+    "size": 614400,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_gnu-make_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_flask",
+    "category": "docs",
+    "title": "Flask Docs",
+    "filename": "devdocs_en_flask_2026-10.zim",
+    "edition": "2026-10",
+    "size": 617472,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_flask_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_kubernetes",
+    "category": "docs",
+    "title": "Kubernetes Docs",
+    "filename": "devdocs_en_kubernetes_2026-10.zim",
+    "edition": "2026-10",
+    "size": 618496,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_kubernetes_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_varnish",
+    "category": "docs",
+    "title": "Varnish Docs",
+    "filename": "devdocs_en_varnish_2026-10.zim",
+    "edition": "2026-10",
+    "size": 651264,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_varnish_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_sass",
+    "category": "docs",
+    "title": "Sass Docs",
+    "filename": "devdocs_en_sass_2026-11.zim",
+    "edition": "2026-11",
+    "size": 654336,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_sass_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_gnuplot",
+    "category": "docs",
+    "title": "Gnuplot Docs",
+    "filename": "devdocs_en_gnuplot_2026-10.zim",
+    "edition": "2026-10",
+    "size": 656384,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_gnuplot_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_mocha",
+    "category": "docs",
+    "title": "Mocha Docs",
+    "filename": "devdocs_en_mocha_2026-10.zim",
+    "edition": "2026-10",
+    "size": 663552,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_mocha_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_npm",
+    "category": "docs",
+    "title": "npm Docs",
+    "filename": "devdocs_en_npm_2026-11.zim",
+    "edition": "2026-11",
+    "size": 664576,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_npm_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_haxe",
+    "category": "docs",
+    "title": "Haxe Docs",
+    "filename": "devdocs_en_haxe_2026-10.zim",
+    "edition": "2026-10",
+    "size": 683008,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_haxe_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_couchdb",
+    "category": "docs",
+    "title": "CouchDB Docs",
+    "filename": "devdocs_en_couchdb_2026-10.zim",
+    "edition": "2026-10",
+    "size": 710656,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_couchdb_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_pytest",
+    "category": "docs",
+    "title": "pytest Docs",
+    "filename": "devdocs_en_pytest_2026-10.zim",
+    "edition": "2026-10",
+    "size": 712704,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_pytest_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_bootstrap",
+    "category": "docs",
+    "title": "Bootstrap Docs",
+    "filename": "devdocs_en_bootstrap_2026-10.zim",
+    "edition": "2026-10",
+    "size": 724992,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_bootstrap_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_dojo",
+    "category": "docs",
+    "title": "Dojo Docs",
+    "filename": "devdocs_en_dojo_2026-10.zim",
+    "edition": "2026-10",
+    "size": 734208,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_dojo_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_lit",
+    "category": "docs",
+    "title": "Lit Docs",
+    "filename": "devdocs_en_lit_2026-10.zim",
+    "edition": "2026-10",
+    "size": 739328,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_lit_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_vueuse",
+    "category": "docs",
+    "title": "VueUse Docs",
+    "filename": "devdocs_en_vueuse_2026-10.zim",
+    "edition": "2026-10",
+    "size": 741376,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_vueuse_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_pony",
+    "category": "docs",
+    "title": "Pony Docs",
+    "filename": "devdocs_en_pony_2026-10.zim",
+    "edition": "2026-10",
+    "size": 769024,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_pony_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_zsh",
+    "category": "docs",
+    "title": "Zsh Docs",
+    "filename": "devdocs_en_zsh_2026-10.zim",
+    "edition": "2026-10",
+    "size": 782336,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_zsh_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_latex",
+    "category": "docs",
+    "title": "LaTeX Docs",
+    "filename": "devdocs_en_latex_2026-08.zim",
+    "edition": "2026-08",
+    "size": 784384,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_latex_2026-08.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_webpack",
+    "category": "docs",
+    "title": "webpack Docs",
+    "filename": "devdocs_en_webpack_2026-11.zim",
+    "edition": "2026-11",
+    "size": 788480,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_webpack_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_gnu-fortran",
+    "category": "docs",
+    "title": "GNU Fortran Docs",
+    "filename": "devdocs_en_gnu-fortran_2026-10.zim",
+    "edition": "2026-10",
+    "size": 790528,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_gnu-fortran_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_codeceptjs",
+    "category": "docs",
+    "title": "CodeceptJS Docs",
+    "filename": "devdocs_en_codeceptjs_2026-10.zim",
+    "edition": "2026-10",
+    "size": 822272,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_codeceptjs_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_spring-boot",
+    "category": "docs",
+    "title": "Spring Boot Docs",
+    "filename": "devdocs_en_spring-boot_2026-10.zim",
+    "edition": "2026-10",
+    "size": 833536,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_spring-boot_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_nginx",
+    "category": "docs",
+    "title": "nginx Docs",
+    "filename": "devdocs_en_nginx_2026-10.zim",
+    "edition": "2026-10",
+    "size": 839680,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_nginx_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_celery",
+    "category": "docs",
+    "title": "Celery Docs",
+    "filename": "devdocs_en_celery_2026-10.zim",
+    "edition": "2026-10",
+    "size": 845824,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_celery_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_codeception",
+    "category": "docs",
+    "title": "Codeception Docs",
+    "filename": "devdocs_en_codeception_2026-10.zim",
+    "edition": "2026-10",
+    "size": 849920,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_codeception_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_valibot",
+    "category": "docs",
+    "title": "Valibot Docs",
+    "filename": "devdocs_en_valibot_2026-10.zim",
+    "edition": "2026-10",
+    "size": 861184,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_valibot_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_nushell",
+    "category": "docs",
+    "title": "Nushell Docs",
+    "filename": "devdocs_en_nushell_2026-11.zim",
+    "edition": "2026-11",
+    "size": 866304,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_nushell_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_openlayers",
+    "category": "docs",
+    "title": "OpenLayers Docs",
+    "filename": "devdocs_en_openlayers_2026-09.zim",
+    "edition": "2026-09",
+    "size": 869376,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_openlayers_2026-09.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_redis",
+    "category": "docs",
+    "title": "Redis Docs",
+    "filename": "devdocs_en_redis_2026-10.zim",
+    "edition": "2026-10",
+    "size": 872448,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_redis_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_threejs",
+    "category": "docs",
+    "title": "Three.js Docs",
+    "filename": "devdocs_en_threejs_2026-10.zim",
+    "edition": "2026-10",
+    "size": 877568,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_threejs_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_playwright",
+    "category": "docs",
+    "title": "Playwright Docs",
+    "filename": "devdocs_en_playwright_2026-10.zim",
+    "edition": "2026-10",
+    "size": 878592,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_playwright_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_svg",
+    "category": "docs",
+    "title": "SVG Docs",
+    "filename": "devdocs_en_svg_2026-10.zim",
+    "edition": "2026-10",
+    "size": 886784,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_svg_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_es-toolkit",
+    "category": "docs",
+    "title": "es-toolkit Docs",
+    "filename": "devdocs_en_es-toolkit_2026-10.zim",
+    "edition": "2026-10",
+    "size": 886784,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_es-toolkit_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_haproxy",
+    "category": "docs",
+    "title": "HAProxy Docs",
+    "filename": "devdocs_en_haproxy_2026-10.zim",
+    "edition": "2026-10",
+    "size": 887808,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_haproxy_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_codeigniter",
+    "category": "docs",
+    "title": "CodeIgniter Docs",
+    "filename": "devdocs_en_codeigniter_2026-10.zim",
+    "edition": "2026-10",
+    "size": 891904,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_codeigniter_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_hammerspoon",
+    "category": "docs",
+    "title": "Hammerspoon Docs",
+    "filename": "devdocs_en_hammerspoon_2026-10.zim",
+    "edition": "2026-10",
+    "size": 894976,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_hammerspoon_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_vitest",
+    "category": "docs",
+    "title": "Vitest Docs",
+    "filename": "devdocs_en_vitest_2026-10.zim",
+    "edition": "2026-10",
+    "size": 916480,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_vitest_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_graphviz",
+    "category": "docs",
+    "title": "Graphviz Docs",
+    "filename": "devdocs_en_graphviz_2026-10.zim",
+    "edition": "2026-10",
+    "size": 918528,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_graphviz_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_phaser",
+    "category": "docs",
+    "title": "Phaser Docs",
+    "filename": "devdocs_en_phaser_2026-10.zim",
+    "edition": "2026-10",
+    "size": 940032,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_phaser_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_vue",
+    "category": "docs",
+    "title": "Vue Docs",
+    "filename": "devdocs_en_vue_2026-11.zim",
+    "edition": "2026-11",
+    "size": 975872,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_vue_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_tokio",
+    "category": "docs",
+    "title": "Tokio Docs",
+    "filename": "devdocs_en_tokio_2026-10.zim",
+    "edition": "2026-10",
+    "size": 988160,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_tokio_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_typescript",
+    "category": "docs",
+    "title": "TypeScript Docs",
+    "filename": "devdocs_en_typescript_2026-10.zim",
+    "edition": "2026-10",
+    "size": 994304,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_typescript_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_opengl",
+    "category": "docs",
+    "title": "OpenGL Docs",
+    "filename": "devdocs_en_opengl_2026-10.zim",
+    "edition": "2026-10",
+    "size": 995328,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_opengl_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_eslint",
+    "category": "docs",
+    "title": "ESLint Docs",
+    "filename": "devdocs_en_eslint_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1032192,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_eslint_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_opentofu",
+    "category": "docs",
+    "title": "OpenTofu Docs",
+    "filename": "devdocs_en_opentofu_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1036288,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_opentofu_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_nextjs",
+    "category": "docs",
+    "title": "Next.js Docs",
+    "filename": "devdocs_en_nextjs_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1043456,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_nextjs_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_phalcon",
+    "category": "docs",
+    "title": "Phalcon Docs",
+    "filename": "devdocs_en_phalcon_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1064960,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_phalcon_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_angularjs",
+    "category": "docs",
+    "title": "Angular.js Docs",
+    "filename": "devdocs_en_angularjs_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1098752,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_angularjs_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_socketio",
+    "category": "docs",
+    "title": "Socket.IO Docs",
+    "filename": "devdocs_en_socketio_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1108992,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_socketio_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_bun",
+    "category": "docs",
+    "title": "Bun Docs",
+    "filename": "devdocs_en_bun_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1143808,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_bun_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_jquery",
+    "category": "docs",
+    "title": "jQuery Docs",
+    "filename": "devdocs_en_jquery_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1161216,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_jquery_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_phoenix",
+    "category": "docs",
+    "title": "Phoenix Docs",
+    "filename": "devdocs_en_phoenix_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1188864,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_phoenix_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_ember",
+    "category": "docs",
+    "title": "Ember.js Docs",
+    "filename": "devdocs_en_ember_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1221632,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_ember_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_wagtail",
+    "category": "docs",
+    "title": "Wagtail Docs",
+    "filename": "devdocs_en_wagtail_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1324032,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_wagtail_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_tcl-tk",
+    "category": "docs",
+    "title": "Tcl/Tk Docs",
+    "filename": "devdocs_en_tcl-tk_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1331200,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_tcl-tk_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_rxjs",
+    "category": "docs",
+    "title": "RxJS Docs",
+    "filename": "devdocs_en_rxjs_2026-08.zim",
+    "edition": "2026-08",
+    "size": 1344512,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_rxjs_2026-08.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_elixir",
+    "category": "docs",
+    "title": "Elixir Docs",
+    "filename": "devdocs_en_elixir_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1345536,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_elixir_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_apache-http-server",
+    "category": "docs",
+    "title": "Apache HTTP Server Docs",
+    "filename": "devdocs_en_apache-http-server_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1349632,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_apache-http-server_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_c",
+    "category": "docs",
+    "title": "C Docs",
+    "filename": "devdocs_en_c_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1357824,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_c_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_meteor",
+    "category": "docs",
+    "title": "Meteor Docs",
+    "filename": "devdocs_en_meteor_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1390592,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_meteor_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_polars",
+    "category": "docs",
+    "title": "Polars Docs",
+    "filename": "devdocs_en_polars_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1401856,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_polars_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_coldfusion",
+    "category": "docs",
+    "title": "ColdFusion Docs",
+    "filename": "devdocs_en_coldfusion_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1413120,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_coldfusion_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_node",
+    "category": "docs",
+    "title": "Node.js Docs",
+    "filename": "devdocs_en_node_2026-08.zim",
+    "edition": "2026-08",
+    "size": 1417216,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_node_2026-08.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_browser-support-tables",
+    "category": "docs",
+    "title": "Support Tables Docs",
+    "filename": "devdocs_en_browser-support-tables_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1434624,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_browser-support-tables_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_cordova",
+    "category": "docs",
+    "title": "Cordova Docs",
+    "filename": "devdocs_en_cordova_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1435648,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_cordova_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_tensorflow-cpp",
+    "category": "docs",
+    "title": "TensorFlow C++ Docs",
+    "filename": "devdocs_en_tensorflow-cpp_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1498112,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_tensorflow-cpp_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_vertx",
+    "category": "docs",
+    "title": "Vert.x Docs",
+    "filename": "devdocs_en_vertx_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1548288,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_vertx_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_love",
+    "category": "docs",
+    "title": "L\u00d6VE Docs",
+    "filename": "devdocs_en_love_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1553408,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_love_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_git",
+    "category": "docs",
+    "title": "Git Docs",
+    "filename": "devdocs_en_git_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1589248,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_git_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_julia",
+    "category": "docs",
+    "title": "Julia Docs",
+    "filename": "devdocs_en_julia_2026-11.zim",
+    "edition": "2026-11",
+    "size": 1641472,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_julia_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_rethinkdb",
+    "category": "docs",
+    "title": "RethinkDB Docs",
+    "filename": "devdocs_en_rethinkdb_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1653760,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_rethinkdb_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_electron",
+    "category": "docs",
+    "title": "Electron Docs",
+    "filename": "devdocs_en_electron_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1673216,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_electron_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_tcllib",
+    "category": "docs",
+    "title": "Tcllib Docs",
+    "filename": "devdocs_en_tcllib_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1682432,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_tcllib_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_gcc",
+    "category": "docs",
+    "title": "GCC Docs",
+    "filename": "devdocs_en_gcc_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1686528,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_gcc_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_go",
+    "category": "docs",
+    "title": "Go Docs",
+    "filename": "devdocs_en_go_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1696768,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_go_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_docker",
+    "category": "docs",
+    "title": "Docker Docs",
+    "filename": "devdocs_en_docker_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1782784,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_docker_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_ocaml",
+    "category": "docs",
+    "title": "OCaml Docs",
+    "filename": "devdocs_en_ocaml_2026-05.zim",
+    "edition": "2026-05",
+    "size": 1783808,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_ocaml_2026-05.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_d",
+    "category": "docs",
+    "title": "D Docs",
+    "filename": "devdocs_en_d_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1808384,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_d_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_influxdata",
+    "category": "docs",
+    "title": "InfluxData Docs",
+    "filename": "devdocs_en_influxdata_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1873920,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_influxdata_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_scala",
+    "category": "docs",
+    "title": "Scala Docs",
+    "filename": "devdocs_en_scala_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1929216,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_scala_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_http",
+    "category": "docs",
+    "title": "HTTP Docs",
+    "filename": "devdocs_en_http_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1949696,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_http_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_godot",
+    "category": "docs",
+    "title": "Godot Docs",
+    "filename": "devdocs_en_godot_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1960960,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_godot_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_duckdb",
+    "category": "docs",
+    "title": "DuckDB Docs",
+    "filename": "devdocs_en_duckdb_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1961984,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_duckdb_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_powershell",
+    "category": "docs",
+    "title": "PowerShell Docs",
+    "filename": "devdocs_en_powershell_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1988608,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_powershell_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_octave",
+    "category": "docs",
+    "title": "Octave Docs",
+    "filename": "devdocs_en_octave_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1995776,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_octave_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_nim",
+    "category": "docs",
+    "title": "Nim Docs",
+    "filename": "devdocs_en_nim_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2104320,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_nim_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_cakephp",
+    "category": "docs",
+    "title": "CakePHP Docs",
+    "filename": "devdocs_en_cakephp_2026-05.zim",
+    "edition": "2026-05",
+    "size": 2119680,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_cakephp_2026-05.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_ruby",
+    "category": "docs",
+    "title": "Ruby Docs",
+    "filename": "devdocs_en_ruby_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2123776,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_ruby_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_yii",
+    "category": "docs",
+    "title": "Yii Docs",
+    "filename": "devdocs_en_yii_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2124800,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_yii_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_angular",
+    "category": "docs",
+    "title": "Angular Docs",
+    "filename": "devdocs_en_angular_2026-08.zim",
+    "edition": "2026-08",
+    "size": 2138112,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_angular_2026-08.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_react-native",
+    "category": "docs",
+    "title": "React Native Docs",
+    "filename": "devdocs_en_react-native_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2147328,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_react-native_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_django",
+    "category": "docs",
+    "title": "Django Docs",
+    "filename": "devdocs_en_django_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2164736,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_django_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_gtk",
+    "category": "docs",
+    "title": "GTK Docs",
+    "filename": "devdocs_en_gtk_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2188288,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_gtk_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_rabbitmq",
+    "category": "docs",
+    "title": "RabbitMQ Docs",
+    "filename": "devdocs_en_rabbitmq_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2275328,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_rabbitmq_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_elisp",
+    "category": "docs",
+    "title": "Elisp Docs",
+    "filename": "devdocs_en_elisp_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2310144,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_elisp_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_astro",
+    "category": "docs",
+    "title": "Astro Docs",
+    "filename": "devdocs_en_astro_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2344960,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_astro_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_crystal",
+    "category": "docs",
+    "title": "Crystal Docs",
+    "filename": "devdocs_en_crystal_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2385920,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_crystal_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_deno",
+    "category": "docs",
+    "title": "Deno Docs",
+    "filename": "devdocs_en_deno_2026-11.zim",
+    "edition": "2026-11",
+    "size": 2532352,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_deno_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_fastapi",
+    "category": "docs",
+    "title": "FastAPI Docs",
+    "filename": "devdocs_en_fastapi_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2548736,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_fastapi_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_postgresql",
+    "category": "docs",
+    "title": "PostgreSQL Docs",
+    "filename": "devdocs_en_postgresql_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2630656,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_postgresql_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_react",
+    "category": "docs",
+    "title": "React Docs",
+    "filename": "devdocs_en_react_2026-11.zim",
+    "edition": "2026-11",
+    "size": 2700288,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_react_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_eigen3",
+    "category": "docs",
+    "title": "Eigen3 Docs",
+    "filename": "devdocs_en_eigen3_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2781184,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_eigen3_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_cmake",
+    "category": "docs",
+    "title": "CMake Docs",
+    "filename": "devdocs_en_cmake_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2886656,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_cmake_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_rails",
+    "category": "docs",
+    "title": "Ruby on Rails Docs",
+    "filename": "devdocs_en_rails_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2937856,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_rails_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_saltstack",
+    "category": "docs",
+    "title": "SaltStack Docs",
+    "filename": "devdocs_en_saltstack_2026-10.zim",
+    "edition": "2026-10",
+    "size": 3024896,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_saltstack_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_symfony",
+    "category": "docs",
+    "title": "Symfony Docs",
+    "filename": "devdocs_en_symfony_2026-10.zim",
+    "edition": "2026-10",
+    "size": 3045376,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_symfony_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_groovy",
+    "category": "docs",
+    "title": "Groovy Docs",
+    "filename": "devdocs_en_groovy_2026-10.zim",
+    "edition": "2026-10",
+    "size": 3319808,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_groovy_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_sqlite",
+    "category": "docs",
+    "title": "SQLite Docs",
+    "filename": "devdocs_en_sqlite_2026-10.zim",
+    "edition": "2026-10",
+    "size": 3487744,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_sqlite_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_laravel",
+    "category": "docs",
+    "title": "Laravel Docs",
+    "filename": "devdocs_en_laravel_2026-10.zim",
+    "edition": "2026-10",
+    "size": 3845120,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_laravel_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_erlang",
+    "category": "docs",
+    "title": "Erlang Docs",
+    "filename": "devdocs_en_erlang_2026-11.zim",
+    "edition": "2026-11",
+    "size": 3931136,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_erlang_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_homebrew",
+    "category": "docs",
+    "title": "Homebrew Docs",
+    "filename": "devdocs_en_homebrew_2026-10.zim",
+    "edition": "2026-10",
+    "size": 4016128,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_homebrew_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_cypress",
+    "category": "docs",
+    "title": "Cypress Docs",
+    "filename": "devdocs_en_cypress_2026-10.zim",
+    "edition": "2026-10",
+    "size": 4061184,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_cypress_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_haskell",
+    "category": "docs",
+    "title": "Haskell Docs",
+    "filename": "devdocs_en_haskell_2026-10.zim",
+    "edition": "2026-10",
+    "size": 4106240,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_haskell_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_web-extensions",
+    "category": "docs",
+    "title": "Web Extensions Docs",
+    "filename": "devdocs_en_web-extensions_2026-10.zim",
+    "edition": "2026-10",
+    "size": 4193280,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_web-extensions_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_r",
+    "category": "docs",
+    "title": "R Docs",
+    "filename": "devdocs_en_r_2026-10.zim",
+    "edition": "2026-10",
+    "size": 4952064,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_r_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_pandas",
+    "category": "docs",
+    "title": "pandas Docs",
+    "filename": "devdocs_en_pandas_2026-10.zim",
+    "edition": "2026-10",
+    "size": 4962304,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_pandas_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_numpy",
+    "category": "docs",
+    "title": "NumPy Docs",
+    "filename": "devdocs_en_numpy_2026-10.zim",
+    "edition": "2026-10",
+    "size": 5249024,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_numpy_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_perl",
+    "category": "docs",
+    "title": "Perl Docs",
+    "filename": "devdocs_en_perl_2026-10.zim",
+    "edition": "2026-10",
+    "size": 5342208,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_perl_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_rust",
+    "category": "docs",
+    "title": "Rust Docs",
+    "filename": "devdocs_en_rust_2026-10.zim",
+    "edition": "2026-10",
+    "size": 6230016,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_rust_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_tensorflow",
+    "category": "docs",
+    "title": "TensorFlow Docs",
+    "filename": "devdocs_en_tensorflow_2026-08.zim",
+    "edition": "2026-08",
+    "size": 6260736,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_tensorflow_2026-08.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_pytorch",
+    "category": "docs",
+    "title": "PyTorch Docs",
+    "filename": "devdocs_en_pytorch_2026-10.zim",
+    "edition": "2026-10",
+    "size": 6397952,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_pytorch_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_odin",
+    "category": "docs",
+    "title": "Odin Docs",
+    "filename": "devdocs_en_odin_2026-10.zim",
+    "edition": "2026-10",
+    "size": 6498304,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_odin_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_php",
+    "category": "docs",
+    "title": "PHP Docs",
+    "filename": "devdocs_en_php_2026-11.zim",
+    "edition": "2026-11",
+    "size": 7593984,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_php_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_cpp",
+    "category": "docs",
+    "title": "C++ Docs",
+    "filename": "devdocs_en_cpp_2026-10.zim",
+    "edition": "2026-10",
+    "size": 8048640,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_cpp_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_kotlin",
+    "category": "docs",
+    "title": "Kotlin Docs",
+    "filename": "devdocs_en_kotlin_2026-10.zim",
+    "edition": "2026-10",
+    "size": 8214528,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_kotlin_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_statsmodels",
+    "category": "docs",
+    "title": "Statsmodels Docs",
+    "filename": "devdocs_en_statsmodels_2026-11.zim",
+    "edition": "2026-11",
+    "size": 8359936,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_statsmodels_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_mariadb",
+    "category": "docs",
+    "title": "MariaDB Docs",
+    "filename": "devdocs_en_mariadb_2026-10.zim",
+    "edition": "2026-10",
+    "size": 9768960,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_mariadb_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_point-cloud-library",
+    "category": "docs",
+    "title": "PointCloudLibrary Docs",
+    "filename": "devdocs_en_point-cloud-library_2026-10.zim",
+    "edition": "2026-10",
+    "size": 9978880,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_point-cloud-library_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_dart",
+    "category": "docs",
+    "title": "Dart Docs",
+    "filename": "devdocs_en_dart_2026-10.zim",
+    "edition": "2026-10",
+    "size": 10044416,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_dart_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_d3",
+    "category": "docs",
+    "title": "D3.js Docs",
+    "filename": "devdocs_en_d3_2026-10.zim",
+    "edition": "2026-10",
+    "size": 10845184,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_d3_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_scikit-image",
+    "category": "docs",
+    "title": "scikit-image Docs",
+    "filename": "devdocs_en_scikit-image_2026-10.zim",
+    "edition": "2026-10",
+    "size": 11034624,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_scikit-image_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_dom",
+    "category": "docs",
+    "title": "Web APIs Docs",
+    "filename": "devdocs_en_dom_2026-11.zim",
+    "edition": "2026-11",
+    "size": 11449344,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_dom_2026-11.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_drupal",
+    "category": "docs",
+    "title": "Drupal Docs",
+    "filename": "devdocs_en_drupal_2026-10.zim",
+    "edition": "2026-10",
+    "size": 12801024,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_drupal_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_chef",
+    "category": "docs",
+    "title": "Chef Docs",
+    "filename": "devdocs_en_chef_2026-10.zim",
+    "edition": "2026-10",
+    "size": 13485056,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_chef_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_wordpress",
+    "category": "docs",
+    "title": "WordPress Docs",
+    "filename": "devdocs_en_wordpress_2026-10.zim",
+    "edition": "2026-10",
+    "size": 14437376,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_wordpress_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_openjdk",
+    "category": "docs",
+    "title": "OpenJDK Docs",
+    "filename": "devdocs_en_openjdk_2026-08.zim",
+    "edition": "2026-08",
+    "size": 15127552,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_openjdk_2026-08.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_ansible",
+    "category": "docs",
+    "title": "Ansible Docs",
+    "filename": "devdocs_en_ansible_2026-10.zim",
+    "edition": "2026-10",
+    "size": 28164096,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_ansible_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_terraform",
+    "category": "docs",
+    "title": "Terraform Docs",
+    "filename": "devdocs_en_terraform_2026-10.zim",
+    "edition": "2026-10",
+    "size": 31618048,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_terraform_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_matplotlib",
+    "category": "docs",
+    "title": "Matplotlib Docs",
+    "filename": "devdocs_en_matplotlib_2026-10.zim",
+    "edition": "2026-10",
+    "size": 33432576,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_matplotlib_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_qt",
+    "category": "docs",
+    "title": "Qt Docs",
+    "filename": "devdocs_en_qt_2026-10.zim",
+    "edition": "2026-10",
+    "size": 50057216,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_qt_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "devdocs_en_scikit-learn",
+    "category": "docs",
+    "title": "scikit-learn Docs",
+    "filename": "devdocs_en_scikit-learn_2026-10.zim",
+    "edition": "2026-10",
+    "size": 58423296,
+    "metalink": "https://lb.download.kiwix.org/zim/devdocs/devdocs_en_scikit-learn_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "unix.stackexchange.com_en_all",
+    "category": "technical",
+    "title": "Unix & Linux",
+    "filename": "unix.stackexchange.com_en_all_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1316253696,
+    "metalink": "https://lb.download.kiwix.org/zim/stack_exchange/unix.stackexchange.com_en_all_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "serverfault.com_en_all",
+    "category": "technical",
+    "title": "Server Fault",
+    "filename": "serverfault.com_en_all_2026-10.zim",
+    "edition": "2026-10",
+    "size": 1636338688,
+    "metalink": "https://lb.download.kiwix.org/zim/stack_exchange/serverfault.com_en_all_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "askubuntu.com_en_all",
+    "category": "technical",
+    "title": "Ask Ubuntu",
+    "filename": "askubuntu.com_en_all_2026-10.zim",
+    "edition": "2026-10",
+    "size": 2767228928,
+    "metalink": "https://lb.download.kiwix.org/zim/stack_exchange/askubuntu.com_en_all_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "superuser.com_en_all",
+    "category": "technical",
+    "title": "Super User",
+    "filename": "superuser.com_en_all_2026-10.zim",
+    "edition": "2026-10",
+    "size": 4014454784,
+    "metalink": "https://lb.download.kiwix.org/zim/stack_exchange/superuser.com_en_all_2026-10.zim.meta4",
+    "language": "eng"
+  },
+  {
+    "id": "wiktionary_en_all",
+    "category": "dictionary",
+    "title": "Wiktionary",
+    "filename": "wiktionary_en_all_nopic_2026-11.zim",
+    "edition": "2026-11",
+    "size": 14847562752,
+    "metalink": "https://lb.download.kiwix.org/zim/wiktionary/wiktionary_en_all_nopic_2026-11.zim.meta4",
+    "language": "eng"
+  }
+]
